@@ -1,0 +1,6 @@
+Cluster,Age,Annual_Income_k,Spending_Score,Purchase_Frequency,Recency_Days,Monetary_Value,Count,Pct_of_Total,Top_Category,Gender_Split,Segment_Name
+0,23.8,30.2,81.9,25.4,9.9,2064.7,190,19.0,Beauty,"{'Female': 0.55, 'Male': 0.45}",Loyal & Active
+1,41.2,20.4,19.6,2.9,236.5,59.1,180,18.0,Groceries,"{'Male': 0.51, 'Female': 0.49}",At-Risk / Dormant (1)
+2,57.2,94.1,74.2,23.5,7.8,1750.7,165,16.5,Home,"{'Female': 0.59, 'Male': 0.41}",Premium / High Value
+3,46.4,104.9,27.4,5.6,132.3,155.0,230,23.0,Electronics,"{'Female': 0.51, 'Male': 0.49}",At-Risk / Dormant (2)
+4,34.3,60.6,64.1,16.8,25.8,1058.0,235,23.5,Fashion,"{'Female': 0.51, 'Male': 0.49}",Moderate / Emerging

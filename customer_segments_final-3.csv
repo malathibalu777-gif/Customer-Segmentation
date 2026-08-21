@@ -1,0 +1,1001 @@
+CustomerID,Age,Annual_Income_k,Spending_Score,Purchase_Frequency,Recency_Days,Preferred_Category,Gender,Monetary_Value,Cluster,Segment_Name
+C1000,40,67.3,68.7,15,30,Fashion,Female,1153.26,4,Moderate / Emerging
+C1001,23,23.2,20.2,4,270,Groceries,Female,92.58,1,At-Risk / Dormant (1)
+C1002,47,25.2,13.2,4,144,Groceries,Female,51.89,1,At-Risk / Dormant (1)
+C1003,20,23.0,33.8,5,202,Groceries,Male,167.32,1,At-Risk / Dormant (1)
+C1004,54,72.1,39.8,2,143,Groceries,Male,75.97,3,At-Risk / Dormant (2)
+C1005,52,14.4,24.8,2,198,Groceries,Female,58.86,1,At-Risk / Dormant (1)
+C1006,34,43.5,67.8,13,15,Groceries,Female,950.91,4,Moderate / Emerging
+C1007,26,64.4,58.2,11,34,Home,Female,533.47,4,Moderate / Emerging
+C1008,58,124.2,89.9,25,5,Home,Male,2573.8,2,Premium / High Value
+C1009,28,15.8,71.2,19,7,Fashion,Male,1342.28,0,Loyal & Active
+C1010,18,24.3,31.1,3,357,Groceries,Male,77.21,1,At-Risk / Dormant (1)
+C1011,21,31.3,83.3,18,9,Fashion,Male,1529.22,0,Loyal & Active
+C1012,39,54.0,54.7,10,11,Home,Male,528.88,4,Moderate / Emerging
+C1013,56,109.1,59.9,26,10,Beauty,Male,1792.72,2,Premium / High Value
+C1014,58,73.1,81.7,21,3,Home,Female,1512.56,2,Premium / High Value
+C1015,59,97.8,55.9,26,7,Electronics,Male,1643.19,2,Premium / High Value
+C1016,36,119.6,24.5,8,82,Groceries,Male,200.52,3,At-Risk / Dormant (2)
+C1017,57,84.0,66.1,29,4,Electronics,Female,1575.39,2,Premium / High Value
+C1018,32,26.9,19.7,2,195,Groceries,Male,46.84,1,At-Risk / Dormant (1)
+C1019,55,120.9,40.2,6,160,Groceries,Female,242.42,3,At-Risk / Dormant (2)
+C1020,35,79.1,75.4,13,48,Groceries,Male,898.21,4,Moderate / Emerging
+C1021,29,22.2,70.1,15,2,Fashion,Female,1038.63,4,Moderate / Emerging
+C1022,51,128.0,34.2,3,134,Electronics,Female,117.29,3,At-Risk / Dormant (2)
+C1023,31,78.7,49.5,22,43,Groceries,Female,1004.02,4,Moderate / Emerging
+C1024,21,43.3,91.9,20,9,Beauty,Female,1612.06,0,Loyal & Active
+C1025,40,110.7,25.7,6,154,Groceries,Female,131.32,3,At-Risk / Dormant (2)
+C1026,24,31.6,63.3,17,8,Electronics,Male,989.09,4,Moderate / Emerging
+C1027,54,91.8,80.7,26,1,Home,Male,2333.24,2,Premium / High Value
+C1028,64,99.6,87.6,24,5,Home,Female,2078.54,2,Premium / High Value
+C1029,48,67.6,75.5,26,3,Beauty,Female,1749.02,2,Premium / High Value
+C1030,43,138.0,16.7,9,119,Groceries,Female,130.23,3,At-Risk / Dormant (2)
+C1031,20,35.2,70.8,27,3,Beauty,Male,1783.7,0,Loyal & Active
+C1032,42,44.5,68.5,11,20,Fashion,Female,886.09,4,Moderate / Emerging
+C1033,39,45.3,65.4,15,30,Fashion,Female,919.4,4,Moderate / Emerging
+C1034,56,93.6,16.1,3,183,Home,Female,57.73,3,At-Risk / Dormant (2)
+C1035,20,34.5,99.2,29,9,Beauty,Female,2859.8,0,Loyal & Active
+C1036,42,21.7,5.9,1,265,Groceries,Male,5.14,1,At-Risk / Dormant (1)
+C1037,39,85.9,46.5,19,38,Fashion,Female,1021.73,4,Moderate / Emerging
+C1038,69,127.0,58.4,23,7,Electronics,Female,1321.9,2,Premium / High Value
+C1039,19,32.4,99.8,29,9,Electronics,Male,3136.93,0,Loyal & Active
+C1040,53,100.7,30.8,4,113,Groceries,Female,147.04,3,At-Risk / Dormant (2)
+C1041,29,23.4,89.8,20,17,Electronics,Female,1472.85,0,Loyal & Active
+C1042,35,84.0,33.4,8,73,Groceries,Male,224.09,3,At-Risk / Dormant (2)
+C1043,47,99.0,75.7,18,2,Electronics,Male,1482.76,2,Premium / High Value
+C1044,37,85.3,40.9,8,157,Electronics,Male,298.65,3,At-Risk / Dormant (2)
+C1045,59,135.5,31.4,7,62,Home,Female,192.04,3,At-Risk / Dormant (2)
+C1046,47,107.1,78.9,24,7,Home,Female,1544.69,2,Premium / High Value
+C1047,38,52.8,52.8,14,19,Fashion,Male,597.82,4,Moderate / Emerging
+C1048,46,116.0,15.1,8,141,Home,Male,134.06,3,At-Risk / Dormant (2)
+C1049,48,83.2,81.4,24,14,Electronics,Male,1667.93,2,Premium / High Value
+C1050,35,63.3,48.5,17,45,Groceries,Female,813.85,4,Moderate / Emerging
+C1051,57,111.0,74.1,20,5,Electronics,Female,1544.78,2,Premium / High Value
+C1052,48,106.2,10.3,9,194,Electronics,Male,90.04,3,At-Risk / Dormant (2)
+C1053,44,55.1,70.8,18,23,Home,Female,1033.34,4,Moderate / Emerging
+C1054,19,40.8,82.7,28,12,Beauty,Male,2578.19,0,Loyal & Active
+C1055,29,43.2,82.5,29,11,Electronics,Female,1924.06,0,Loyal & Active
+C1056,30,79.7,77.8,20,25,Fashion,Female,1719.0,4,Moderate / Emerging
+C1057,28,32.8,75.4,17,5,Electronics,Female,1483.46,4,Moderate / Emerging
+C1058,54,113.8,33.4,6,95,Groceries,Female,195.02,3,At-Risk / Dormant (2)
+C1059,46,20.0,32.6,5,338,Groceries,Male,165.32,1,At-Risk / Dormant (1)
+C1060,42,87.3,43.3,7,163,Electronics,Female,300.31,3,At-Risk / Dormant (2)
+C1061,19,41.6,97.8,27,5,Fashion,Female,2523.58,0,Loyal & Active
+C1062,31,67.2,45.1,24,45,Fashion,Male,1250.14,4,Moderate / Emerging
+C1063,27,43.3,87.9,33,4,Electronics,Female,3357.77,0,Loyal & Active
+C1064,33,51.0,64.9,12,40,Home,Male,727.65,4,Moderate / Emerging
+C1065,63,12.8,30.4,3,338,Groceries,Male,95.4,1,At-Risk / Dormant (1)
+C1066,55,17.5,19.7,3,285,Groceries,Female,69.19,1,At-Risk / Dormant (1)
+C1067,67,123.0,91.3,29,10,Electronics,Female,3137.06,2,Premium / High Value
+C1068,25,29.8,68.9,24,1,Beauty,Male,1659.53,0,Loyal & Active
+C1069,43,48.3,75.1,23,26,Groceries,Male,1694.71,4,Moderate / Emerging
+C1070,25,23.1,72.9,16,19,Electronics,Male,1063.15,4,Moderate / Emerging
+C1071,41,45.1,48.6,22,46,Home,Female,1265.45,4,Moderate / Emerging
+C1072,26,70.1,49.6,20,10,Fashion,Male,850.27,4,Moderate / Emerging
+C1073,39,13.8,19.6,1,363,Groceries,Male,20.23,1,At-Risk / Dormant (1)
+C1074,39,106.8,38.2,7,167,Electronics,Male,244.14,3,At-Risk / Dormant (2)
+C1075,39,127.2,19.0,4,165,Electronics,Female,69.28,3,At-Risk / Dormant (2)
+C1076,39,28.0,30.1,1,101,Groceries,Male,28.96,1,At-Risk / Dormant (1)
+C1077,29,21.9,71.9,34,14,Beauty,Female,2932.34,0,Loyal & Active
+C1078,38,62.2,52.7,16,28,Groceries,Female,693.1,4,Moderate / Emerging
+C1079,40,120.3,18.3,6,145,Electronics,Male,113.25,3,At-Risk / Dormant (2)
+C1080,21,23.2,11.3,1,307,Groceries,Female,9.41,1,At-Risk / Dormant (1)
+C1081,20,28.5,93.5,31,14,Beauty,Male,2497.95,0,Loyal & Active
+C1082,49,119.5,28.9,5,81,Groceries,Female,141.01,3,At-Risk / Dormant (2)
+C1083,18,44.8,94.7,27,5,Electronics,Female,2567.6,0,Loyal & Active
+C1084,59,130.8,35.8,3,115,Electronics,Male,97.04,3,At-Risk / Dormant (2)
+C1085,44,50.4,58.0,20,41,Fashion,Male,1074.84,4,Moderate / Emerging
+C1086,60,106.1,70.7,23,13,Electronics,Male,1357.45,2,Premium / High Value
+C1087,34,14.3,13.4,3,118,Groceries,Female,37.04,1,At-Risk / Dormant (1)
+C1088,26,23.3,30.9,1,250,Groceries,Female,36.67,1,At-Risk / Dormant (1)
+C1089,59,110.5,23.7,2,96,Home,Male,55.83,3,At-Risk / Dormant (2)
+C1090,38,129.1,24.0,4,153,Groceries,Male,89.66,3,At-Risk / Dormant (2)
+C1091,33,66.6,61.7,14,21,Fashion,Female,888.28,4,Moderate / Emerging
+C1092,40,44.4,49.9,13,17,Groceries,Female,754.98,4,Moderate / Emerging
+C1093,25,39.6,68.4,29,6,Beauty,Female,1591.79,0,Loyal & Active
+C1094,41,10.8,13.4,4,274,Groceries,Male,60.26,1,At-Risk / Dormant (1)
+C1095,46,97.6,16.1,9,116,Electronics,Female,170.89,3,At-Risk / Dormant (2)
+C1096,25,11.3,19.5,5,311,Groceries,Male,81.56,1,At-Risk / Dormant (1)
+C1097,25,40.9,73.2,20,12,Fashion,Female,1265.74,4,Moderate / Emerging
+C1098,24,23.5,88.2,31,9,Beauty,Female,3238.11,0,Loyal & Active
+C1099,32,22.7,19.0,5,171,Groceries,Male,96.43,1,At-Risk / Dormant (1)
+C1100,40,28.2,14.8,3,338,Groceries,Male,35.77,1,At-Risk / Dormant (1)
+C1101,47,131.0,28.2,6,135,Electronics,Male,152.8,3,At-Risk / Dormant (2)
+C1102,60,111.1,75.9,18,11,Home,Female,1338.85,2,Premium / High Value
+C1103,58,113.3,38.5,7,77,Groceries,Female,290.3,3,At-Risk / Dormant (2)
+C1104,35,76.2,56.0,19,14,Fashion,Female,1163.23,4,Moderate / Emerging
+C1105,31,40.3,56.8,13,24,Fashion,Male,884.73,4,Moderate / Emerging
+C1106,33,63.1,46.3,15,26,Fashion,Female,635.47,4,Moderate / Emerging
+C1107,51,62.9,93.4,20,6,Home,Male,1896.56,2,Premium / High Value
+C1108,27,17.4,83.4,25,2,Fashion,Male,2112.79,0,Loyal & Active
+C1109,54,121.2,78.5,29,2,Beauty,Male,2190.58,2,Premium / High Value
+C1110,44,89.0,68.7,11,18,Home,Female,655.69,4,Moderate / Emerging
+C1111,19,23.0,11.2,5,345,Groceries,Female,66.7,1,At-Risk / Dormant (1)
+C1112,69,112.9,81.8,20,7,Home,Male,1867.21,2,Premium / High Value
+C1113,61,23.6,18.7,4,117,Groceries,Female,74.75,1,At-Risk / Dormant (1)
+C1114,29,34.4,88.2,23,17,Fashion,Male,2112.38,0,Loyal & Active
+C1115,37,118.3,42.3,7,129,Electronics,Male,263.8,3,At-Risk / Dormant (2)
+C1116,18,32.0,93.3,33,12,Electronics,Female,3132.83,0,Loyal & Active
+C1117,46,82.1,82.4,26,8,Beauty,Male,2309.48,2,Premium / High Value
+C1118,28,57.8,48.7,11,26,Groceries,Male,538.95,4,Moderate / Emerging
+C1119,51,75.7,11.5,6,62,Electronics,Female,82.53,3,At-Risk / Dormant (2)
+C1120,53,114.6,75.7,24,4,Electronics,Male,1897.71,2,Premium / High Value
+C1121,59,117.8,34.3,4,104,Electronics,Male,130.12,3,At-Risk / Dormant (2)
+C1122,40,14.8,18.2,4,143,Groceries,Male,80.73,1,At-Risk / Dormant (1)
+C1123,38,92.9,16.9,9,163,Groceries,Male,132.05,3,At-Risk / Dormant (2)
+C1124,39,125.8,23.1,3,91,Home,Male,66.1,3,At-Risk / Dormant (2)
+C1125,42,85.3,79.1,13,15,Groceries,Male,965.35,4,Moderate / Emerging
+C1126,36,70.3,75.7,22,33,Groceries,Male,1619.97,4,Moderate / Emerging
+C1127,55,124.8,29.2,9,148,Electronics,Female,292.42,3,At-Risk / Dormant (2)
+C1128,64,115.5,70.9,29,13,Home,Female,2043.08,2,Premium / High Value
+C1129,42,14.6,21.7,1,124,Groceries,Male,24.25,1,At-Risk / Dormant (1)
+C1130,41,52.0,57.0,13,21,Fashion,Male,763.67,4,Moderate / Emerging
+C1131,58,127.6,71.1,23,13,Electronics,Female,1531.99,2,Premium / High Value
+C1132,43,75.5,42.4,5,151,Electronics,Female,238.29,3,At-Risk / Dormant (2)
+C1133,59,83.8,79.0,19,3,Beauty,Female,1343.87,2,Premium / High Value
+C1134,29,63.9,78.0,10,26,Fashion,Female,694.01,4,Moderate / Emerging
+C1135,27,40.5,91.3,32,5,Fashion,Female,2926.86,0,Loyal & Active
+C1136,26,40.5,89.5,33,17,Electronics,Male,2670.97,0,Loyal & Active
+C1137,18,32.2,61.8,22,6,Fashion,Female,1092.62,0,Loyal & Active
+C1138,22,21.6,89.3,31,2,Fashion,Female,2932.51,0,Loyal & Active
+C1139,19,26.0,95.7,23,8,Beauty,Female,2210.87,0,Loyal & Active
+C1140,22,44.9,74.2,16,18,Beauty,Male,1161.33,4,Moderate / Emerging
+C1141,37,130.2,26.8,8,81,Groceries,Male,254.45,3,At-Risk / Dormant (2)
+C1142,26,17.7,15.7,4,244,Groceries,Male,64.59,1,At-Risk / Dormant (1)
+C1143,58,131.0,14.3,6,89,Home,Male,98.27,3,At-Risk / Dormant (2)
+C1144,51,68.3,78.2,23,7,Beauty,Male,1539.21,2,Premium / High Value
+C1145,56,129.1,56.9,24,7,Home,Male,1403.4,2,Premium / High Value
+C1146,26,26.1,5.0,4,163,Groceries,Female,22.94,1,At-Risk / Dormant (1)
+C1147,54,112.0,23.3,6,137,Groceries,Male,144.45,3,At-Risk / Dormant (2)
+C1148,36,23.9,13.7,5,287,Groceries,Male,74.47,1,At-Risk / Dormant (1)
+C1149,38,99.8,13.4,6,170,Groceries,Female,76.28,3,At-Risk / Dormant (2)
+C1150,27,74.9,78.2,22,16,Home,Male,1439.94,4,Moderate / Emerging
+C1151,24,19.2,82.8,23,18,Electronics,Female,1872.33,0,Loyal & Active
+C1152,66,61.5,94.6,19,6,Electronics,Female,1721.53,2,Premium / High Value
+C1153,40,109.9,38.8,3,166,Groceries,Male,133.49,3,At-Risk / Dormant (2)
+C1154,55,91.0,61.5,22,8,Home,Female,1214.45,2,Premium / High Value
+C1155,44,82.6,65.4,11,32,Fashion,Female,853.71,4,Moderate / Emerging
+C1156,53,139.7,19.6,8,117,Groceries,Female,185.53,3,At-Risk / Dormant (2)
+C1157,63,13.9,29.5,5,262,Groceries,Female,132.61,1,At-Risk / Dormant (1)
+C1158,21,26.2,62.2,19,19,Fashion,Male,1109.97,4,Moderate / Emerging
+C1159,55,69.4,92.6,23,8,Home,Female,2466.78,2,Premium / High Value
+C1160,33,43.0,57.9,22,49,Home,Male,1511.55,4,Moderate / Emerging
+C1161,64,16.5,30.8,3,205,Groceries,Female,90.31,1,At-Risk / Dormant (1)
+C1162,42,82.1,69.2,14,38,Fashion,Female,899.43,4,Moderate / Emerging
+C1163,30,17.8,18.7,2,158,Groceries,Female,37.79,1,At-Risk / Dormant (1)
+C1164,49,108.8,77.6,29,4,Beauty,Male,2419.42,2,Premium / High Value
+C1165,22,14.4,22.5,5,175,Groceries,Male,102.31,1,At-Risk / Dormant (1)
+C1166,53,131.0,38.7,7,165,Home,Male,296.52,3,At-Risk / Dormant (2)
+C1167,41,25.0,23.7,2,361,Groceries,Female,38.9,1,At-Risk / Dormant (1)
+C1168,43,75.1,31.8,2,180,Electronics,Female,52.13,3,At-Risk / Dormant (2)
+C1169,50,138.2,38.8,3,113,Groceries,Female,111.11,3,At-Risk / Dormant (2)
+C1170,39,92.8,33.4,9,172,Home,Female,282.98,3,At-Risk / Dormant (2)
+C1171,26,66.3,53.2,24,49,Groceries,Male,1182.64,4,Moderate / Emerging
+C1172,18,26.8,96.8,18,16,Electronics,Female,1736.14,0,Loyal & Active
+C1173,45,77.6,71.6,20,11,Electronics,Male,1329.32,4,Moderate / Emerging
+C1174,29,57.0,59.1,21,12,Home,Female,1088.32,4,Moderate / Emerging
+C1175,38,79.2,33.2,2,116,Home,Male,61.34,3,At-Risk / Dormant (2)
+C1176,40,80.0,31.3,2,98,Home,Male,74.49,3,At-Risk / Dormant (2)
+C1177,43,70.7,10.6,8,105,Electronics,Female,81.78,3,At-Risk / Dormant (2)
+C1178,32,28.6,28.9,5,147,Groceries,Female,141.3,1,At-Risk / Dormant (1)
+C1179,36,10.2,31.5,3,265,Groceries,Male,97.39,1,At-Risk / Dormant (1)
+C1180,42,82.4,51.6,11,19,Groceries,Female,677.34,4,Moderate / Emerging
+C1181,45,17.5,15.6,1,200,Groceries,Female,13.99,1,At-Risk / Dormant (1)
+C1182,52,81.7,22.2,5,197,Groceries,Male,119.05,3,At-Risk / Dormant (2)
+C1183,44,88.5,54.7,20,41,Home,Male,1188.51,4,Moderate / Emerging
+C1184,56,98.4,61.1,20,9,Electronics,Male,1274.46,2,Premium / High Value
+C1185,20,32.4,76.4,25,8,Beauty,Male,1595.67,0,Loyal & Active
+C1186,53,111.5,28.9,3,159,Home,Female,92.83,3,At-Risk / Dormant (2)
+C1187,38,101.8,35.6,3,104,Home,Male,88.18,3,At-Risk / Dormant (2)
+C1188,68,103.2,62.4,29,9,Beauty,Male,1879.19,2,Premium / High Value
+C1189,27,27.6,26.8,3,159,Groceries,Male,88.1,1,At-Risk / Dormant (1)
+C1190,51,93.5,74.3,27,7,Electronics,Female,1774.17,2,Premium / High Value
+C1191,63,24.1,9.6,1,162,Groceries,Male,10.91,1,At-Risk / Dormant (1)
+C1192,21,17.8,23.3,2,189,Groceries,Female,37.85,1,At-Risk / Dormant (1)
+C1193,27,16.4,84.3,15,11,Fashion,Male,1438.4,0,Loyal & Active
+C1194,19,39.0,90.8,21,17,Beauty,Male,1876.54,0,Loyal & Active
+C1195,36,104.2,42.2,9,167,Electronics,Female,336.9,3,At-Risk / Dormant (2)
+C1196,45,133.0,34.3,8,116,Electronics,Male,234.2,3,At-Risk / Dormant (2)
+C1197,18,33.5,80.9,21,10,Beauty,Male,2006.95,0,Loyal & Active
+C1198,29,81.0,52.2,13,12,Home,Female,562.6,4,Moderate / Emerging
+C1199,19,34.1,95.2,16,9,Fashion,Male,1339.86,0,Loyal & Active
+C1200,23,17.9,94.7,29,4,Electronics,Male,2579.13,0,Loyal & Active
+C1201,37,81.3,62.4,16,13,Groceries,Male,1046.42,4,Moderate / Emerging
+C1202,22,24.8,7.0,2,340,Groceries,Male,14.25,1,At-Risk / Dormant (1)
+C1203,41,82.6,49.4,14,18,Groceries,Female,588.04,4,Moderate / Emerging
+C1204,68,125.0,70.5,27,10,Electronics,Male,1743.4,2,Premium / High Value
+C1205,33,40.2,51.4,16,22,Fashion,Female,736.46,4,Moderate / Emerging
+C1206,23,37.3,81.4,26,19,Beauty,Male,1873.9,0,Loyal & Active
+C1207,53,129.7,69.1,19,9,Beauty,Female,1266.24,2,Premium / High Value
+C1208,41,66.6,72.4,20,49,Fashion,Male,1566.18,4,Moderate / Emerging
+C1209,58,15.5,12.1,5,229,Groceries,Female,53.66,1,At-Risk / Dormant (1)
+C1210,25,29.6,87.5,26,1,Fashion,Male,2153.68,0,Loyal & Active
+C1211,20,19.7,63.0,17,15,Beauty,Female,1024.27,4,Moderate / Emerging
+C1212,69,107.8,71.6,19,6,Beauty,Female,1619.67,2,Premium / High Value
+C1213,20,22.0,19.0,5,362,Groceries,Male,112.28,1,At-Risk / Dormant (1)
+C1214,41,27.5,28.4,5,207,Groceries,Female,159.05,1,At-Risk / Dormant (1)
+C1215,44,131.1,14.8,4,63,Groceries,Male,53.08,3,At-Risk / Dormant (2)
+C1216,55,18.7,9.6,1,261,Groceries,Male,7.94,1,At-Risk / Dormant (1)
+C1217,52,72.8,21.9,8,172,Home,Male,162.37,3,At-Risk / Dormant (2)
+C1218,49,102.5,70.2,24,3,Home,Male,1527.64,2,Premium / High Value
+C1219,56,19.5,10.0,1,341,Groceries,Male,10.02,1,At-Risk / Dormant (1)
+C1220,47,104.9,41.5,7,72,Electronics,Female,322.77,3,At-Risk / Dormant (2)
+C1221,38,14.4,29.1,4,358,Groceries,Male,133.08,1,At-Risk / Dormant (1)
+C1222,54,85.1,64.8,29,4,Home,Male,2138.43,2,Premium / High Value
+C1223,24,23.4,63.3,17,12,Electronics,Male,1015.7,4,Moderate / Emerging
+C1224,50,85.0,74.3,25,8,Beauty,Male,1996.62,2,Premium / High Value
+C1225,28,27.3,68.3,29,4,Fashion,Male,1832.41,0,Loyal & Active
+C1226,42,69.1,51.5,10,33,Groceries,Male,424.55,4,Moderate / Emerging
+C1227,58,87.3,12.4,5,168,Electronics,Female,67.0,3,At-Risk / Dormant (2)
+C1228,48,66.0,60.3,24,13,Beauty,Female,1163.45,4,Moderate / Emerging
+C1229,27,75.5,58.5,17,34,Groceries,Male,958.37,4,Moderate / Emerging
+C1230,48,82.6,13.0,5,83,Home,Female,60.56,3,At-Risk / Dormant (2)
+C1231,54,64.3,93.3,24,12,Electronics,Male,2412.4,2,Premium / High Value
+C1232,36,48.3,55.1,12,43,Fashion,Male,731.62,4,Moderate / Emerging
+C1233,42,44.7,69.8,15,28,Home,Male,964.95,4,Moderate / Emerging
+C1234,28,40.1,89.6,31,10,Electronics,Male,3123.83,0,Loyal & Active
+C1235,26,26.9,69.5,25,5,Beauty,Male,1594.27,0,Loyal & Active
+C1236,43,100.1,22.8,8,150,Groceries,Female,178.48,3,At-Risk / Dormant (2)
+C1237,48,81.5,62.4,18,2,Home,Female,1225.19,4,Moderate / Emerging
+C1238,23,20.3,76.8,21,14,Electronics,Female,1737.26,0,Loyal & Active
+C1239,55,99.5,24.2,6,79,Home,Female,173.51,3,At-Risk / Dormant (2)
+C1240,25,16.0,71.0,30,6,Fashion,Male,1895.84,0,Loyal & Active
+C1241,25,43.0,81.9,28,5,Electronics,Female,2442.09,0,Loyal & Active
+C1242,33,46.5,77.8,12,36,Home,Male,974.56,4,Moderate / Emerging
+C1243,60,17.8,7.6,5,226,Groceries,Female,44.31,1,At-Risk / Dormant (1)
+C1244,35,108.9,22.4,8,196,Home,Female,154.57,3,At-Risk / Dormant (2)
+C1245,20,26.2,97.0,25,13,Beauty,Female,2669.24,0,Loyal & Active
+C1246,49,72.1,14.6,6,80,Groceries,Female,89.99,3,At-Risk / Dormant (2)
+C1247,23,30.3,94.5,29,10,Electronics,Male,2493.49,0,Loyal & Active
+C1248,25,28.0,79.3,33,18,Beauty,Female,2590.14,0,Loyal & Active
+C1249,50,75.6,34.8,6,187,Electronics,Female,194.92,3,At-Risk / Dormant (2)
+C1250,27,29.6,74.0,31,2,Electronics,Male,2366.78,0,Loyal & Active
+C1251,68,100.9,68.4,19,3,Home,Male,1501.82,2,Premium / High Value
+C1252,34,22.4,10.5,4,146,Groceries,Female,43.16,1,At-Risk / Dormant (1)
+C1253,63,60.0,92.4,22,2,Electronics,Male,2139.91,2,Premium / High Value
+C1254,38,72.9,19.2,6,63,Home,Male,116.06,3,At-Risk / Dormant (2)
+C1255,41,96.0,32.5,6,191,Home,Male,159.99,3,At-Risk / Dormant (2)
+C1256,37,62.2,77.6,11,31,Fashion,Female,762.39,4,Moderate / Emerging
+C1257,57,97.2,88.1,28,13,Beauty,Male,2458.91,2,Premium / High Value
+C1258,63,81.4,80.3,20,12,Electronics,Female,1484.1,2,Premium / High Value
+C1259,24,34.0,75.1,30,5,Electronics,Female,1966.21,0,Loyal & Active
+C1260,62,15.4,19.5,1,289,Groceries,Female,19.53,1,At-Risk / Dormant (1)
+C1261,44,67.1,52.7,19,38,Fashion,Female,930.33,4,Moderate / Emerging
+C1262,29,41.5,87.2,30,7,Fashion,Male,2362.88,0,Loyal & Active
+C1263,58,97.8,12.1,8,88,Home,Female,95.41,3,At-Risk / Dormant (2)
+C1264,44,97.4,32.8,2,153,Groceries,Male,55.98,3,At-Risk / Dormant (2)
+C1265,64,107.3,66.9,28,10,Home,Female,2193.7,2,Premium / High Value
+C1266,34,24.1,16.0,1,193,Groceries,Male,18.35,1,At-Risk / Dormant (1)
+C1267,49,116.5,42.5,3,166,Groceries,Female,138.09,3,At-Risk / Dormant (2)
+C1268,27,84.2,70.4,20,14,Home,Male,1186.22,4,Moderate / Emerging
+C1269,46,103.2,18.2,9,172,Home,Female,181.88,3,At-Risk / Dormant (2)
+C1270,34,59.3,70.3,10,14,Groceries,Female,789.6,4,Moderate / Emerging
+C1271,24,23.9,87.9,25,18,Beauty,Male,2432.87,0,Loyal & Active
+C1272,59,119.6,94.3,18,8,Beauty,Female,1435.3,2,Premium / High Value
+C1273,51,103.6,23.3,4,179,Groceries,Female,98.56,3,At-Risk / Dormant (2)
+C1274,34,70.3,53.9,21,25,Home,Female,1283.27,4,Moderate / Emerging
+C1275,28,31.6,86.2,18,10,Fashion,Male,1599.61,0,Loyal & Active
+C1276,22,25.4,96.1,20,13,Fashion,Female,2034.56,0,Loyal & Active
+C1277,30,88.6,65.0,12,29,Home,Female,767.01,4,Moderate / Emerging
+C1278,19,44.4,83.7,22,6,Beauty,Male,1862.54,0,Loyal & Active
+C1279,64,10.3,24.9,3,332,Groceries,Male,60.79,1,At-Risk / Dormant (1)
+C1280,38,84.7,60.9,15,42,Fashion,Male,964.28,4,Moderate / Emerging
+C1281,18,18.8,28.9,4,305,Groceries,Male,96.25,1,At-Risk / Dormant (1)
+C1282,49,101.9,12.6,2,70,Groceries,Male,24.54,3,At-Risk / Dormant (2)
+C1283,50,101.7,43.7,5,131,Groceries,Female,200.38,3,At-Risk / Dormant (2)
+C1284,29,41.0,78.4,20,6,Beauty,Female,1596.49,0,Loyal & Active
+C1285,33,20.1,14.0,4,199,Groceries,Female,47.79,1,At-Risk / Dormant (1)
+C1286,36,88.1,21.4,9,122,Groceries,Male,207.36,3,At-Risk / Dormant (2)
+C1287,52,98.3,27.7,2,176,Groceries,Female,61.94,3,At-Risk / Dormant (2)
+C1288,44,103.7,14.2,4,178,Home,Male,49.15,3,At-Risk / Dormant (2)
+C1289,62,97.9,88.6,26,1,Home,Male,1939.0,2,Premium / High Value
+C1290,65,127.4,70.9,19,7,Home,Female,1156.09,2,Premium / High Value
+C1291,56,25.1,16.2,2,173,Groceries,Male,37.29,1,At-Risk / Dormant (1)
+C1292,30,88.6,56.9,13,12,Groceries,Male,748.04,4,Moderate / Emerging
+C1293,35,43.9,64.2,22,24,Groceries,Female,1393.9,4,Moderate / Emerging
+C1294,56,124.1,44.8,2,106,Electronics,Male,75.5,3,At-Risk / Dormant (2)
+C1295,32,51.3,59.6,14,48,Fashion,Male,884.32,4,Moderate / Emerging
+C1296,61,95.0,85.5,25,6,Home,Female,2452.14,2,Premium / High Value
+C1297,35,130.8,32.4,4,141,Home,Male,146.61,3,At-Risk / Dormant (2)
+C1298,20,30.9,84.7,18,4,Fashion,Male,1601.47,0,Loyal & Active
+C1299,21,20.8,90.0,19,5,Beauty,Female,1419.49,0,Loyal & Active
+C1300,31,81.5,72.0,13,34,Groceries,Female,790.88,4,Moderate / Emerging
+C1301,50,140.0,22.9,9,128,Groceries,Female,168.95,3,At-Risk / Dormant (2)
+C1302,28,72.3,64.7,23,38,Fashion,Female,1343.74,4,Moderate / Emerging
+C1303,54,118.5,12.8,8,129,Electronics,Male,87.48,3,At-Risk / Dormant (2)
+C1304,51,25.7,19.7,4,186,Groceries,Male,71.24,1,At-Risk / Dormant (1)
+C1305,59,101.0,70.3,19,14,Beauty,Female,1274.29,2,Premium / High Value
+C1306,41,89.4,25.0,5,76,Electronics,Male,147.15,3,At-Risk / Dormant (2)
+C1307,34,77.7,78.2,14,44,Groceries,Male,1143.14,4,Moderate / Emerging
+C1308,68,121.1,79.2,27,3,Beauty,Female,2424.92,2,Premium / High Value
+C1309,26,67.5,73.8,17,12,Home,Female,1360.16,4,Moderate / Emerging
+C1310,37,89.8,58.4,18,15,Groceries,Male,888.27,4,Moderate / Emerging
+C1311,32,66.6,54.4,20,20,Fashion,Female,1190.67,4,Moderate / Emerging
+C1312,32,68.1,54.3,21,43,Home,Female,1037.72,4,Moderate / Emerging
+C1313,52,13.1,8.0,3,158,Groceries,Female,25.34,1,At-Risk / Dormant (1)
+C1314,48,131.5,20.9,2,199,Groceries,Male,39.14,3,At-Risk / Dormant (2)
+C1315,44,44.2,69.9,13,28,Fashion,Female,1089.59,4,Moderate / Emerging
+C1316,45,78.2,29.1,7,173,Home,Male,184.43,3,At-Risk / Dormant (2)
+C1317,37,101.2,12.4,7,89,Home,Male,79.13,3,At-Risk / Dormant (2)
+C1318,63,28.8,30.9,5,286,Groceries,Male,181.12,1,At-Risk / Dormant (1)
+C1319,24,34.1,93.7,17,2,Electronics,Female,1290.02,0,Loyal & Active
+C1320,27,22.5,69.5,29,3,Beauty,Female,2174.07,0,Loyal & Active
+C1321,26,31.1,82.1,26,2,Electronics,Female,2326.99,0,Loyal & Active
+C1322,36,82.7,31.4,4,105,Home,Female,142.5,3,At-Risk / Dormant (2)
+C1323,27,86.9,64.6,16,14,Groceries,Female,1229.75,4,Moderate / Emerging
+C1324,46,17.2,22.4,4,175,Groceries,Male,106.65,1,At-Risk / Dormant (1)
+C1325,26,45.0,49.5,19,47,Home,Male,776.96,4,Moderate / Emerging
+C1326,36,120.1,19.6,5,191,Home,Male,110.62,3,At-Risk / Dormant (2)
+C1327,34,87.3,70.2,17,13,Fashion,Female,1263.24,4,Moderate / Emerging
+C1328,22,14.0,27.8,2,113,Groceries,Male,58.88,1,At-Risk / Dormant (1)
+C1329,29,26.9,70.4,15,2,Fashion,Male,899.02,4,Moderate / Emerging
+C1330,38,23.1,11.3,1,125,Groceries,Female,11.98,1,At-Risk / Dormant (1)
+C1331,42,115.5,24.8,9,71,Groceries,Female,266.28,3,At-Risk / Dormant (2)
+C1332,46,26.4,25.2,4,149,Groceries,Male,117.4,1,At-Risk / Dormant (1)
+C1333,34,81.1,72.2,19,37,Groceries,Male,1338.4,4,Moderate / Emerging
+C1334,24,23.0,92.8,25,1,Electronics,Female,1893.07,0,Loyal & Active
+C1335,45,88.0,30.5,6,134,Home,Female,172.92,3,At-Risk / Dormant (2)
+C1336,62,22.6,13.1,3,297,Groceries,Female,44.43,1,At-Risk / Dormant (1)
+C1337,33,80.8,70.2,10,24,Fashion,Female,758.58,4,Moderate / Emerging
+C1338,46,60.1,78.8,28,3,Electronics,Male,2170.52,2,Premium / High Value
+C1339,37,52.3,67.2,14,19,Groceries,Male,773.38,4,Moderate / Emerging
+C1340,42,41.4,63.4,23,33,Fashion,Female,1415.56,4,Moderate / Emerging
+C1341,49,114.7,23.9,4,159,Home,Male,94.42,3,At-Risk / Dormant (2)
+C1342,29,42.5,69.6,17,11,Electronics,Male,1386.03,4,Moderate / Emerging
+C1343,29,27.6,64.3,18,1,Electronics,Female,1222.72,4,Moderate / Emerging
+C1344,57,101.7,37.4,9,64,Home,Male,311.24,3,At-Risk / Dormant (2)
+C1345,50,130.8,37.7,4,139,Electronics,Male,152.33,3,At-Risk / Dormant (2)
+C1346,42,56.3,72.9,15,32,Home,Male,903.69,4,Moderate / Emerging
+C1347,53,96.0,66.2,20,7,Home,Female,1574.27,2,Premium / High Value
+C1348,19,30.0,70.1,16,7,Electronics,Female,1058.82,4,Moderate / Emerging
+C1349,51,61.8,58.2,22,14,Beauty,Male,1269.06,2,Premium / High Value
+C1350,26,28.1,60.9,17,2,Beauty,Female,975.37,4,Moderate / Emerging
+C1351,43,114.6,38.1,5,103,Groceries,Female,204.41,3,At-Risk / Dormant (2)
+C1352,63,109.8,81.9,27,6,Electronics,Female,2354.8,2,Premium / High Value
+C1353,19,15.5,77.0,18,4,Electronics,Male,1505.37,0,Loyal & Active
+C1354,47,115.1,26.9,7,188,Electronics,Male,170.84,3,At-Risk / Dormant (2)
+C1355,22,20.8,70.6,26,19,Beauty,Female,1700.26,0,Loyal & Active
+C1356,58,138.3,18.0,3,69,Electronics,Male,45.91,3,At-Risk / Dormant (2)
+C1357,53,136.1,16.1,8,132,Home,Male,136.81,3,At-Risk / Dormant (2)
+C1358,47,130.7,18.1,5,83,Electronics,Male,73.84,3,At-Risk / Dormant (2)
+C1359,27,40.8,83.2,32,19,Fashion,Male,2766.43,0,Loyal & Active
+C1360,40,128.7,24.1,4,103,Electronics,Male,110.66,3,At-Risk / Dormant (2)
+C1361,34,66.1,76.7,12,23,Home,Female,1064.29,4,Moderate / Emerging
+C1362,23,41.6,61.3,20,18,Beauty,Male,1201.01,4,Moderate / Emerging
+C1363,29,74.7,53.5,11,44,Groceries,Male,578.92,4,Moderate / Emerging
+C1364,20,28.0,87.7,19,16,Beauty,Male,1384.34,0,Loyal & Active
+C1365,27,25.5,83.2,23,4,Beauty,Female,2044.31,0,Loyal & Active
+C1366,57,10.8,10.9,4,249,Groceries,Female,49.2,1,At-Risk / Dormant (1)
+C1367,25,15.5,91.4,22,9,Fashion,Female,1805.42,0,Loyal & Active
+C1368,35,88.9,28.2,5,105,Home,Male,136.56,3,At-Risk / Dormant (2)
+C1369,57,100.4,70.7,26,4,Electronics,Female,2087.34,2,Premium / High Value
+C1370,26,27.8,89.0,23,1,Electronics,Female,2355.79,0,Loyal & Active
+C1371,23,21.6,19.1,3,119,Groceries,Female,51.41,1,At-Risk / Dormant (1)
+C1372,22,24.8,65.3,25,8,Beauty,Female,1665.52,0,Loyal & Active
+C1373,29,28.3,68.2,17,10,Fashion,Male,1016.79,4,Moderate / Emerging
+C1374,27,35.4,61.6,22,1,Fashion,Female,1139.39,4,Moderate / Emerging
+C1375,60,18.6,29.7,4,329,Groceries,Female,138.34,1,At-Risk / Dormant (1)
+C1376,34,59.6,61.2,22,36,Fashion,Male,1519.01,4,Moderate / Emerging
+C1377,23,37.3,65.9,27,15,Beauty,Male,1964.37,0,Loyal & Active
+C1378,55,66.6,91.1,24,9,Beauty,Female,1791.77,2,Premium / High Value
+C1379,39,11.1,23.8,2,153,Groceries,Male,54.14,1,At-Risk / Dormant (1)
+C1380,56,91.7,18.0,3,183,Groceries,Female,52.66,3,At-Risk / Dormant (2)
+C1381,24,22.5,96.8,24,1,Electronics,Male,2176.74,0,Loyal & Active
+C1382,22,27.3,32.8,1,129,Groceries,Male,33.41,1,At-Risk / Dormant (1)
+C1383,58,74.5,23.6,4,72,Electronics,Female,78.97,3,At-Risk / Dormant (2)
+C1384,42,123.3,21.4,3,108,Electronics,Male,70.79,3,At-Risk / Dormant (2)
+C1385,54,88.2,86.4,27,10,Home,Female,2409.72,2,Premium / High Value
+C1386,43,48.4,61.3,18,29,Fashion,Male,965.07,4,Moderate / Emerging
+C1387,20,17.1,74.4,29,14,Beauty,Female,1888.53,0,Loyal & Active
+C1388,57,68.4,56.0,18,10,Electronics,Male,880.69,2,Premium / High Value
+C1389,64,18.2,33.5,2,346,Groceries,Male,55.13,1,At-Risk / Dormant (1)
+C1390,26,19.8,72.3,28,17,Fashion,Male,2095.5,0,Loyal & Active
+C1391,21,44.5,62.1,29,12,Beauty,Male,2046.07,0,Loyal & Active
+C1392,53,13.4,34.3,5,344,Groceries,Male,138.4,1,At-Risk / Dormant (1)
+C1393,28,29.6,61.7,34,17,Electronics,Female,1719.36,0,Loyal & Active
+C1394,39,62.8,54.4,17,49,Home,Male,951.72,4,Moderate / Emerging
+C1395,26,43.1,64.5,20,8,Fashion,Female,1454.86,4,Moderate / Emerging
+C1396,57,130.8,25.7,2,129,Home,Female,47.84,3,At-Risk / Dormant (2)
+C1397,48,138.4,10.9,5,146,Electronics,Female,51.22,3,At-Risk / Dormant (2)
+C1398,31,16.5,34.7,2,192,Groceries,Male,72.07,1,At-Risk / Dormant (1)
+C1399,66,71.3,67.6,26,6,Beauty,Female,1598.86,2,Premium / High Value
+C1400,29,24.8,83.0,16,13,Beauty,Male,1076.53,4,Moderate / Emerging
+C1401,38,69.5,52.5,23,28,Groceries,Female,1321.12,4,Moderate / Emerging
+C1402,26,73.9,48.9,17,47,Groceries,Female,873.08,4,Moderate / Emerging
+C1403,29,48.4,61.6,20,41,Fashion,Female,1271.8,4,Moderate / Emerging
+C1404,44,89.5,66.1,11,17,Groceries,Female,797.39,4,Moderate / Emerging
+C1405,49,22.4,15.1,1,242,Groceries,Female,16.16,1,At-Risk / Dormant (1)
+C1406,65,82.1,93.3,21,3,Beauty,Male,1728.79,2,Premium / High Value
+C1407,48,113.6,14.5,3,73,Electronics,Female,40.93,3,At-Risk / Dormant (2)
+C1408,21,40.4,84.1,28,4,Fashion,Female,2002.63,0,Loyal & Active
+C1409,34,50.4,64.8,23,45,Home,Male,1269.74,4,Moderate / Emerging
+C1410,40,58.5,49.1,16,45,Groceries,Male,840.97,4,Moderate / Emerging
+C1411,51,116.9,77.2,20,10,Home,Male,1765.47,2,Premium / High Value
+C1412,51,23.1,21.6,1,212,Groceries,Female,25.6,1,At-Risk / Dormant (1)
+C1413,45,72.3,18.5,5,81,Home,Female,97.25,3,At-Risk / Dormant (2)
+C1414,58,17.5,15.5,1,286,Groceries,Female,13.54,1,At-Risk / Dormant (1)
+C1415,58,15.4,34.2,3,348,Groceries,Female,86.42,1,At-Risk / Dormant (1)
+C1416,21,26.1,10.9,5,274,Groceries,Female,61.32,1,At-Risk / Dormant (1)
+C1417,57,63.1,71.0,23,9,Home,Female,1684.44,2,Premium / High Value
+C1418,37,63.7,64.8,15,25,Home,Male,1017.99,4,Moderate / Emerging
+C1419,49,121.7,25.1,9,187,Groceries,Male,251.33,3,At-Risk / Dormant (2)
+C1420,22,39.5,61.6,20,15,Fashion,Female,1332.18,4,Moderate / Emerging
+C1421,29,18.5,28.9,1,162,Groceries,Female,32.77,1,At-Risk / Dormant (1)
+C1422,34,42.2,49.2,15,33,Fashion,Female,606.99,4,Moderate / Emerging
+C1423,32,42.9,72.4,19,35,Groceries,Female,1511.8,4,Moderate / Emerging
+C1424,51,117.4,27.0,7,186,Home,Female,215.52,3,At-Risk / Dormant (2)
+C1425,38,75.1,12.1,9,106,Groceries,Male,99.58,3,At-Risk / Dormant (2)
+C1426,21,42.2,88.3,26,7,Beauty,Male,2424.78,0,Loyal & Active
+C1427,29,43.2,89.5,24,14,Beauty,Female,1988.33,0,Loyal & Active
+C1428,44,41.2,63.5,15,48,Fashion,Male,1126.99,4,Moderate / Emerging
+C1429,46,81.7,20.0,5,154,Home,Female,81.34,3,At-Risk / Dormant (2)
+C1430,39,127.0,28.4,9,84,Groceries,Female,263.76,3,At-Risk / Dormant (2)
+C1431,49,116.0,21.7,2,175,Groceries,Female,37.61,3,At-Risk / Dormant (2)
+C1432,40,95.1,18.2,6,176,Electronics,Male,118.47,3,At-Risk / Dormant (2)
+C1433,33,80.4,75.2,17,35,Fashion,Male,1112.66,4,Moderate / Emerging
+C1434,39,73.6,35.1,8,177,Home,Female,251.08,3,At-Risk / Dormant (2)
+C1435,22,26.1,73.6,32,1,Electronics,Male,2349.9,0,Loyal & Active
+C1436,24,36.9,79.9,19,12,Fashion,Male,1770.0,0,Loyal & Active
+C1437,51,81.9,29.7,6,106,Groceries,Female,157.65,3,At-Risk / Dormant (2)
+C1438,67,106.6,88.1,23,10,Home,Male,1737.95,2,Premium / High Value
+C1439,29,76.7,76.5,13,28,Home,Male,1097.52,4,Moderate / Emerging
+C1440,55,72.3,36.7,8,127,Electronics,Female,293.67,3,At-Risk / Dormant (2)
+C1441,34,88.5,53.5,16,41,Fashion,Female,997.0,4,Moderate / Emerging
+C1442,55,104.9,58.1,20,13,Beauty,Male,997.75,2,Premium / High Value
+C1443,24,14.1,10.1,5,287,Groceries,Female,53.45,1,At-Risk / Dormant (1)
+C1444,37,90.0,64.3,20,11,Fashion,Male,1148.59,4,Moderate / Emerging
+C1445,38,62.1,70.4,22,13,Groceries,Female,1336.16,4,Moderate / Emerging
+C1446,36,45.2,76.4,18,28,Fashion,Female,1476.1,4,Moderate / Emerging
+C1447,21,20.5,68.3,22,12,Fashion,Female,1558.91,0,Loyal & Active
+C1448,55,29.9,22.2,4,346,Groceries,Female,97.85,1,At-Risk / Dormant (1)
+C1449,20,19.3,17.7,1,290,Groceries,Male,16.35,1,At-Risk / Dormant (1)
+C1450,44,58.1,58.9,13,28,Groceries,Female,749.76,4,Moderate / Emerging
+C1451,66,79.0,58.2,21,14,Home,Female,1175.99,2,Premium / High Value
+C1452,45,78.5,38.9,6,133,Electronics,Female,278.59,3,At-Risk / Dormant (2)
+C1453,28,27.0,63.0,31,19,Electronics,Male,1790.7,0,Loyal & Active
+C1454,52,124.6,10.9,2,91,Groceries,Male,20.01,3,At-Risk / Dormant (2)
+C1455,38,60.0,74.7,14,31,Groceries,Female,984.95,4,Moderate / Emerging
+C1456,66,66.6,60.0,23,13,Electronics,Female,1415.66,2,Premium / High Value
+C1457,27,17.0,22.8,4,139,Groceries,Female,82.16,1,At-Risk / Dormant (1)
+C1458,56,119.5,25.8,9,128,Home,Female,270.77,3,At-Risk / Dormant (2)
+C1459,56,91.6,17.3,6,95,Home,Female,94.07,3,At-Risk / Dormant (2)
+C1460,23,36.6,80.5,32,15,Fashion,Female,2983.85,0,Loyal & Active
+C1461,20,17.1,63.0,31,18,Beauty,Male,1643.23,0,Loyal & Active
+C1462,37,54.9,56.6,12,28,Home,Female,721.73,4,Moderate / Emerging
+C1463,54,108.3,58.9,22,3,Home,Female,1506.75,2,Premium / High Value
+C1464,49,107.2,13.1,9,152,Electronics,Female,102.28,3,At-Risk / Dormant (2)
+C1465,18,17.3,92.1,19,1,Beauty,Female,2077.71,0,Loyal & Active
+C1466,18,21.3,66.6,20,1,Fashion,Female,1306.9,0,Loyal & Active
+C1467,58,76.6,40.7,8,73,Electronics,Female,383.65,3,At-Risk / Dormant (2)
+C1468,33,41.5,51.4,22,19,Fashion,Male,1210.78,4,Moderate / Emerging
+C1469,39,50.8,59.0,15,49,Fashion,Male,814.76,4,Moderate / Emerging
+C1470,49,116.7,27.4,4,116,Electronics,Male,95.94,3,At-Risk / Dormant (2)
+C1471,25,38.1,82.9,20,1,Electronics,Male,1527.84,0,Loyal & Active
+C1472,64,100.5,80.0,26,11,Home,Male,1741.39,2,Premium / High Value
+C1473,22,21.9,77.4,34,19,Electronics,Male,2256.72,0,Loyal & Active
+C1474,38,133.9,34.2,8,130,Electronics,Female,230.33,3,At-Risk / Dormant (2)
+C1475,52,125.4,74.6,27,8,Electronics,Female,1952.12,2,Premium / High Value
+C1476,48,82.9,88.0,25,7,Electronics,Female,2460.11,2,Premium / High Value
+C1477,46,112.7,57.4,22,5,Home,Female,1081.66,2,Premium / High Value
+C1478,39,76.7,68.2,10,13,Home,Female,581.15,4,Moderate / Emerging
+C1479,44,63.8,47.7,10,25,Fashion,Female,504.37,4,Moderate / Emerging
+C1480,43,71.6,66.2,11,16,Groceries,Male,640.0,4,Moderate / Emerging
+C1481,26,44.8,90.7,15,11,Beauty,Female,1141.52,4,Moderate / Emerging
+C1482,25,17.4,87.3,17,10,Electronics,Male,1286.33,0,Loyal & Active
+C1483,48,92.1,11.3,2,129,Groceries,Male,26.43,3,At-Risk / Dormant (2)
+C1484,38,81.9,80.0,11,31,Groceries,Female,993.16,4,Moderate / Emerging
+C1485,20,22.8,93.9,28,8,Electronics,Female,2475.72,0,Loyal & Active
+C1486,26,30.5,98.3,28,13,Fashion,Female,2923.95,0,Loyal & Active
+C1487,57,120.8,27.4,2,162,Groceries,Female,55.62,3,At-Risk / Dormant (2)
+C1488,19,20.5,96.5,28,18,Electronics,Female,2893.44,0,Loyal & Active
+C1489,28,69.0,65.8,21,48,Home,Female,1482.77,4,Moderate / Emerging
+C1490,49,104.4,78.5,27,5,Beauty,Female,2228.64,2,Premium / High Value
+C1491,38,72.0,60.2,10,44,Fashion,Male,545.68,4,Moderate / Emerging
+C1492,28,27.8,30.2,2,103,Groceries,Female,49.26,1,At-Risk / Dormant (1)
+C1493,26,24.9,79.1,23,17,Beauty,Female,1786.97,0,Loyal & Active
+C1494,39,104.8,22.1,5,166,Home,Male,127.78,3,At-Risk / Dormant (2)
+C1495,27,34.1,90.3,23,5,Electronics,Female,2134.64,0,Loyal & Active
+C1496,51,131.0,43.7,8,174,Electronics,Female,396.08,3,At-Risk / Dormant (2)
+C1497,46,137.9,23.3,3,194,Electronics,Male,83.65,3,At-Risk / Dormant (2)
+C1498,50,126.2,61.1,20,9,Electronics,Female,1057.58,2,Premium / High Value
+C1499,46,99.0,86.3,24,13,Electronics,Female,2230.08,2,Premium / High Value
+C1500,22,19.7,30.9,4,107,Groceries,Female,132.22,1,At-Risk / Dormant (1)
+C1501,28,43.0,95.1,25,5,Electronics,Female,2833.94,0,Loyal & Active
+C1502,36,135.4,34.8,5,159,Electronics,Female,207.8,3,At-Risk / Dormant (2)
+C1503,49,82.0,70.3,18,2,Beauty,Female,1359.89,2,Premium / High Value
+C1504,43,21.7,34.1,4,336,Groceries,Male,122.41,1,At-Risk / Dormant (1)
+C1505,46,94.9,56.9,24,8,Electronics,Female,1528.68,2,Premium / High Value
+C1506,44,21.0,13.6,1,189,Groceries,Female,11.46,1,At-Risk / Dormant (1)
+C1507,37,126.4,15.3,7,177,Groceries,Male,119.13,3,At-Risk / Dormant (2)
+C1508,59,76.4,77.6,28,3,Electronics,Male,2529.31,2,Premium / High Value
+C1509,53,21.1,25.0,4,270,Groceries,Female,95.31,1,At-Risk / Dormant (1)
+C1510,49,119.2,35.1,7,185,Electronics,Male,258.54,3,At-Risk / Dormant (2)
+C1511,34,65.4,61.7,19,46,Groceries,Female,1139.54,4,Moderate / Emerging
+C1512,52,111.5,35.1,9,178,Groceries,Female,308.04,3,At-Risk / Dormant (2)
+C1513,25,29.1,87.7,19,15,Beauty,Male,1539.91,0,Loyal & Active
+C1514,39,139.1,31.2,6,79,Electronics,Female,206.83,3,At-Risk / Dormant (2)
+C1515,56,28.0,31.7,1,105,Groceries,Female,37.23,1,At-Risk / Dormant (1)
+C1516,56,79.2,38.3,5,185,Home,Male,225.26,3,At-Risk / Dormant (2)
+C1517,24,30.5,61.9,19,6,Fashion,Male,1023.1,4,Moderate / Emerging
+C1518,64,107.3,58.1,26,14,Electronics,Male,1737.04,2,Premium / High Value
+C1519,23,35.9,76.9,26,4,Fashion,Male,2189.29,0,Loyal & Active
+C1520,41,81.4,40.8,6,78,Home,Female,220.6,3,At-Risk / Dormant (2)
+C1521,38,21.2,13.3,2,130,Groceries,Male,22.0,1,At-Risk / Dormant (1)
+C1522,63,70.0,68.8,20,2,Electronics,Male,1248.31,2,Premium / High Value
+C1523,46,121.3,35.4,5,139,Electronics,Male,206.18,3,At-Risk / Dormant (2)
+C1524,36,135.2,40.2,6,66,Home,Male,254.05,3,At-Risk / Dormant (2)
+C1525,38,55.0,67.7,11,10,Fashion,Male,810.55,4,Moderate / Emerging
+C1526,55,111.4,59.6,19,11,Beauty,Female,1022.4,2,Premium / High Value
+C1527,23,15.5,89.1,16,2,Beauty,Male,1550.7,0,Loyal & Active
+C1528,35,80.5,52.2,20,23,Fashion,Female,846.94,4,Moderate / Emerging
+C1529,27,16.3,89.6,19,17,Fashion,Male,1617.5,0,Loyal & Active
+C1530,38,75.5,70.8,19,22,Home,Male,1413.4,4,Moderate / Emerging
+C1531,21,20.3,93.5,34,14,Electronics,Male,2728.98,0,Loyal & Active
+C1532,26,40.1,65.4,10,14,Home,Male,738.5,4,Moderate / Emerging
+C1533,42,93.8,16.4,7,170,Home,Male,102.63,3,At-Risk / Dormant (2)
+C1534,59,89.8,93.2,20,13,Home,Male,1977.54,2,Premium / High Value
+C1535,59,85.1,31.2,9,179,Electronics,Male,270.15,3,At-Risk / Dormant (2)
+C1536,24,28.7,99.4,34,16,Electronics,Male,3509.44,0,Loyal & Active
+C1537,27,24.2,69.3,29,9,Fashion,Female,1694.14,0,Loyal & Active
+C1538,40,16.5,7.5,2,319,Groceries,Male,12.1,1,At-Risk / Dormant (1)
+C1539,42,109.7,43.8,9,144,Groceries,Female,458.78,3,At-Risk / Dormant (2)
+C1540,21,17.8,63.5,24,17,Electronics,Male,1383.57,0,Loyal & Active
+C1541,36,84.0,19.0,5,109,Electronics,Female,107.15,3,At-Risk / Dormant (2)
+C1542,39,88.8,18.3,4,91,Home,Male,87.82,3,At-Risk / Dormant (2)
+C1543,29,65.9,50.6,22,43,Home,Male,984.71,4,Moderate / Emerging
+C1544,27,22.6,99.8,29,15,Beauty,Male,2622.34,0,Loyal & Active
+C1545,45,119.5,63.1,18,4,Beauty,Female,1209.79,2,Premium / High Value
+C1546,27,47.4,59.8,18,46,Groceries,Female,1276.8,4,Moderate / Emerging
+C1547,62,13.1,32.3,3,178,Groceries,Female,113.02,1,At-Risk / Dormant (1)
+C1548,33,69.6,75.0,11,14,Home,Female,825.95,4,Moderate / Emerging
+C1549,19,22.7,73.4,33,8,Beauty,Male,2708.13,0,Loyal & Active
+C1550,22,25.8,71.8,16,19,Electronics,Male,981.42,4,Moderate / Emerging
+C1551,39,44.9,60.9,23,44,Groceries,Male,1668.2,4,Moderate / Emerging
+C1552,49,23.4,6.9,1,171,Groceries,Female,8.18,1,At-Risk / Dormant (1)
+C1553,27,38.6,97.2,17,10,Fashion,Male,1430.14,0,Loyal & Active
+C1554,54,80.5,76.6,29,13,Home,Female,2043.18,2,Premium / High Value
+C1555,66,66.8,63.7,22,4,Electronics,Female,1177.26,2,Premium / High Value
+C1556,46,106.4,43.5,2,137,Electronics,Female,79.06,3,At-Risk / Dormant (2)
+C1557,43,109.7,22.3,2,61,Electronics,Female,50.24,3,At-Risk / Dormant (2)
+C1558,24,31.7,87.1,28,15,Beauty,Female,2320.09,0,Loyal & Active
+C1559,36,104.5,22.4,6,169,Electronics,Male,112.27,3,At-Risk / Dormant (2)
+C1560,26,39.2,92.2,33,2,Fashion,Female,2850.58,0,Loyal & Active
+C1561,57,129.8,64.5,22,14,Beauty,Female,1692.23,2,Premium / High Value
+C1562,61,83.9,90.3,19,7,Electronics,Male,1804.7,2,Premium / High Value
+C1563,54,15.3,22.4,2,235,Groceries,Female,43.3,1,At-Risk / Dormant (1)
+C1564,36,94.5,41.4,2,148,Electronics,Female,71.76,3,At-Risk / Dormant (2)
+C1565,59,98.5,14.7,2,108,Electronics,Male,35.12,3,At-Risk / Dormant (2)
+C1566,64,23.1,23.2,4,308,Groceries,Male,104.71,1,At-Risk / Dormant (1)
+C1567,47,116.1,39.4,7,171,Home,Male,251.69,3,At-Risk / Dormant (2)
+C1568,41,79.2,30.2,3,114,Home,Female,75.02,3,At-Risk / Dormant (2)
+C1569,55,116.7,56.8,19,3,Home,Male,887.8,2,Premium / High Value
+C1570,27,24.8,66.6,16,3,Fashion,Male,903.79,4,Moderate / Emerging
+C1571,25,23.9,75.8,20,4,Beauty,Male,1564.98,0,Loyal & Active
+C1572,56,25.2,10.6,1,224,Groceries,Female,12.42,1,At-Risk / Dormant (1)
+C1573,19,36.0,63.7,29,12,Electronics,Male,1844.89,0,Loyal & Active
+C1574,50,106.0,38.0,3,117,Home,Female,129.64,3,At-Risk / Dormant (2)
+C1575,63,69.3,76.6,28,10,Electronics,Female,2098.38,2,Premium / High Value
+C1576,18,44.5,97.6,15,5,Beauty,Male,1586.15,0,Loyal & Active
+C1577,34,62.5,51.6,15,36,Groceries,Female,845.79,4,Moderate / Emerging
+C1578,51,80.4,22.6,9,185,Electronics,Female,176.87,3,At-Risk / Dormant (2)
+C1579,40,71.6,63.6,22,26,Groceries,Male,1321.53,4,Moderate / Emerging
+C1580,44,122.0,17.6,6,191,Electronics,Female,111.4,3,At-Risk / Dormant (2)
+C1581,19,39.0,76.7,15,8,Beauty,Male,952.93,4,Moderate / Emerging
+C1582,45,23.0,12.9,5,308,Groceries,Female,60.93,1,At-Risk / Dormant (1)
+C1583,24,21.3,29.8,5,355,Groceries,Female,151.07,1,At-Risk / Dormant (1)
+C1584,42,29.6,12.5,2,272,Groceries,Male,29.96,1,At-Risk / Dormant (1)
+C1585,54,106.1,28.0,4,119,Groceries,Male,110.86,3,At-Risk / Dormant (2)
+C1586,27,48.9,75.3,22,30,Home,Female,1866.03,0,Loyal & Active
+C1587,33,89.7,47.1,10,21,Groceries,Female,458.2,4,Moderate / Emerging
+C1588,20,35.9,75.6,17,15,Beauty,Male,1437.57,0,Loyal & Active
+C1589,29,17.8,71.0,22,3,Beauty,Female,1621.62,0,Loyal & Active
+C1590,51,90.4,40.2,8,183,Home,Female,371.33,3,At-Risk / Dormant (2)
+C1591,28,13.6,27.8,5,290,Groceries,Female,134.05,1,At-Risk / Dormant (1)
+C1592,46,16.4,32.6,4,151,Groceries,Female,135.84,1,At-Risk / Dormant (1)
+C1593,59,16.5,14.4,2,221,Groceries,Male,30.3,1,At-Risk / Dormant (1)
+C1594,59,83.9,78.8,24,7,Electronics,Male,1828.7,2,Premium / High Value
+C1595,18,40.3,75.1,15,4,Beauty,Male,966.23,4,Moderate / Emerging
+C1596,52,132.6,13.7,4,170,Home,Male,45.89,3,At-Risk / Dormant (2)
+C1597,32,41.5,67.5,23,34,Home,Male,1252.35,4,Moderate / Emerging
+C1598,42,74.0,64.0,21,24,Home,Male,1544.81,4,Moderate / Emerging
+C1599,47,24.0,18.8,2,202,Groceries,Female,33.64,1,At-Risk / Dormant (1)
+C1600,23,27.0,97.5,24,13,Beauty,Male,2069.97,0,Loyal & Active
+C1601,18,33.3,66.8,34,7,Electronics,Female,2485.63,0,Loyal & Active
+C1602,40,94.2,10.8,3,184,Home,Female,30.07,3,At-Risk / Dormant (2)
+C1603,47,104.9,36.8,5,71,Electronics,Female,184.44,3,At-Risk / Dormant (2)
+C1604,45,20.8,26.0,5,304,Groceries,Male,112.45,1,At-Risk / Dormant (1)
+C1605,56,103.0,76.7,25,12,Home,Female,2270.12,2,Premium / High Value
+C1606,20,24.3,83.6,22,19,Electronics,Male,2097.85,0,Loyal & Active
+C1607,28,35.1,68.7,33,14,Beauty,Female,2597.0,0,Loyal & Active
+C1608,43,66.4,69.9,14,27,Fashion,Female,942.11,4,Moderate / Emerging
+C1609,38,78.1,64.2,16,32,Groceries,Male,1135.0,4,Moderate / Emerging
+C1610,29,34.7,70.7,28,9,Beauty,Female,1697.61,0,Loyal & Active
+C1611,42,93.6,17.4,7,187,Groceries,Female,97.86,3,At-Risk / Dormant (2)
+C1612,64,29.9,16.1,2,205,Groceries,Female,26.02,1,At-Risk / Dormant (1)
+C1613,59,16.3,34.0,3,112,Groceries,Female,105.53,1,At-Risk / Dormant (1)
+C1614,64,23.2,6.9,2,164,Groceries,Male,13.55,1,At-Risk / Dormant (1)
+C1615,59,11.3,29.1,3,240,Groceries,Female,87.93,1,At-Risk / Dormant (1)
+C1616,61,64.0,93.0,19,2,Home,Female,1418.87,2,Premium / High Value
+C1617,33,58.7,46.5,15,48,Groceries,Male,675.93,4,Moderate / Emerging
+C1618,50,87.7,55.2,23,9,Home,Female,1380.34,2,Premium / High Value
+C1619,20,44.0,98.3,27,1,Fashion,Female,2593.26,0,Loyal & Active
+C1620,67,76.8,79.0,19,7,Home,Female,1640.42,2,Premium / High Value
+C1621,22,36.0,93.2,31,16,Electronics,Female,2580.66,0,Loyal & Active
+C1622,51,122.3,60.1,25,10,Home,Male,1690.7,2,Premium / High Value
+C1623,23,16.7,75.1,26,5,Fashion,Female,2021.67,0,Loyal & Active
+C1624,20,44.5,73.9,32,4,Fashion,Male,2091.21,0,Loyal & Active
+C1625,42,55.7,78.0,14,39,Fashion,Female,977.0,4,Moderate / Emerging
+C1626,26,20.7,79.7,21,11,Fashion,Female,1759.41,0,Loyal & Active
+C1627,57,92.6,61.8,18,7,Beauty,Female,1259.21,2,Premium / High Value
+C1628,65,79.9,72.7,23,14,Electronics,Male,1615.67,2,Premium / High Value
+C1629,38,81.8,68.6,16,23,Fashion,Female,991.48,4,Moderate / Emerging
+C1630,61,64.0,75.2,28,6,Beauty,Female,2414.71,2,Premium / High Value
+C1631,39,65.6,55.6,23,45,Home,Male,1365.38,4,Moderate / Emerging
+C1632,40,126.1,33.8,8,167,Groceries,Male,264.78,3,At-Risk / Dormant (2)
+C1633,20,13.8,12.0,2,262,Groceries,Male,23.88,1,At-Risk / Dormant (1)
+C1634,66,101.5,88.1,20,11,Electronics,Male,1553.56,2,Premium / High Value
+C1635,47,113.2,25.2,9,164,Electronics,Female,238.3,3,At-Risk / Dormant (2)
+C1636,18,36.3,65.1,28,19,Beauty,Female,1719.81,0,Loyal & Active
+C1637,55,101.0,57.8,23,7,Beauty,Female,1592.96,2,Premium / High Value
+C1638,52,115.6,27.6,3,117,Groceries,Female,82.14,3,At-Risk / Dormant (2)
+C1639,56,66.0,60.8,23,3,Electronics,Male,1390.5,2,Premium / High Value
+C1640,54,137.9,29.5,2,177,Home,Female,60.55,3,At-Risk / Dormant (2)
+C1641,36,78.8,10.2,3,69,Home,Female,35.7,3,At-Risk / Dormant (2)
+C1642,29,31.2,79.9,31,8,Electronics,Female,2774.94,0,Loyal & Active
+C1643,63,122.9,80.8,20,4,Beauty,Female,1584.41,2,Premium / High Value
+C1644,35,113.2,13.4,5,149,Home,Male,72.86,3,At-Risk / Dormant (2)
+C1645,39,59.2,71.6,15,37,Fashion,Female,1111.05,4,Moderate / Emerging
+C1646,52,100.8,92.8,18,10,Beauty,Female,1665.3,2,Premium / High Value
+C1647,54,63.5,68.5,29,9,Beauty,Female,1742.01,2,Premium / High Value
+C1648,26,27.8,11.9,1,104,Groceries,Male,11.73,1,At-Risk / Dormant (1)
+C1649,60,78.1,87.5,26,12,Home,Male,2043.69,2,Premium / High Value
+C1650,28,37.9,85.6,28,8,Fashion,Female,2794.52,0,Loyal & Active
+C1651,49,95.0,84.4,20,3,Home,Female,1576.87,2,Premium / High Value
+C1652,65,96.8,58.2,24,13,Home,Female,1649.49,2,Premium / High Value
+C1653,30,88.9,47.9,21,13,Fashion,Male,1019.2,4,Moderate / Emerging
+C1654,55,85.5,66.9,25,13,Electronics,Female,1760.5,2,Premium / High Value
+C1655,52,102.4,73.1,26,10,Electronics,Female,1933.25,2,Premium / High Value
+C1656,32,64.6,56.6,22,42,Home,Female,1060.6,4,Moderate / Emerging
+C1657,62,111.1,88.7,21,1,Home,Male,1770.18,2,Premium / High Value
+C1658,24,16.2,60.5,17,1,Fashion,Female,863.59,4,Moderate / Emerging
+C1659,64,87.2,57.2,28,5,Home,Female,1680.37,2,Premium / High Value
+C1660,20,44.0,79.2,16,11,Electronics,Male,1240.27,4,Moderate / Emerging
+C1661,20,21.9,30.4,2,215,Groceries,Male,67.56,1,At-Risk / Dormant (1)
+C1662,66,86.4,58.9,25,2,Home,Female,1307.86,2,Premium / High Value
+C1663,45,28.0,21.1,3,207,Groceries,Male,54.81,1,At-Risk / Dormant (1)
+C1664,25,40.3,70.1,29,8,Beauty,Female,1956.73,0,Loyal & Active
+C1665,48,125.8,38.6,6,181,Home,Male,271.12,3,At-Risk / Dormant (2)
+C1666,38,25.6,31.9,3,177,Groceries,Male,103.75,1,At-Risk / Dormant (1)
+C1667,25,44.4,77.5,22,7,Fashion,Female,1649.71,0,Loyal & Active
+C1668,39,82.4,20.7,5,165,Groceries,Female,104.22,3,At-Risk / Dormant (2)
+C1669,49,101.1,38.2,5,197,Home,Female,159.23,3,At-Risk / Dormant (2)
+C1670,64,14.9,22.2,1,197,Groceries,Male,26.5,1,At-Risk / Dormant (1)
+C1671,36,76.3,71.7,18,15,Home,Female,1376.51,4,Moderate / Emerging
+C1672,18,16.3,11.9,1,117,Groceries,Female,10.88,1,At-Risk / Dormant (1)
+C1673,24,17.4,6.0,4,348,Groceries,Female,24.82,1,At-Risk / Dormant (1)
+C1674,27,24.7,75.4,22,2,Fashion,Female,1399.68,0,Loyal & Active
+C1675,29,27.1,68.5,29,4,Fashion,Female,2356.65,0,Loyal & Active
+C1676,29,23.1,91.1,22,14,Electronics,Male,1743.48,0,Loyal & Active
+C1677,41,136.6,20.7,8,116,Electronics,Female,175.41,3,At-Risk / Dormant (2)
+C1678,67,68.8,57.0,26,12,Electronics,Female,1331.11,2,Premium / High Value
+C1679,18,35.5,71.9,33,18,Fashion,Male,2579.18,0,Loyal & Active
+C1680,32,29.4,30.1,3,319,Groceries,Female,100.3,1,At-Risk / Dormant (1)
+C1681,66,104.2,81.0,28,4,Home,Female,2425.33,2,Premium / High Value
+C1682,45,15.0,27.2,3,328,Groceries,Female,85.34,1,At-Risk / Dormant (1)
+C1683,24,28.4,73.5,22,2,Electronics,Female,1870.85,0,Loyal & Active
+C1684,33,29.9,31.2,3,313,Groceries,Female,77.82,1,At-Risk / Dormant (1)
+C1685,29,21.3,81.4,22,6,Fashion,Male,1669.68,0,Loyal & Active
+C1686,28,62.4,50.1,13,35,Home,Male,585.72,4,Moderate / Emerging
+C1687,21,26.1,25.0,2,339,Groceries,Male,59.76,1,At-Risk / Dormant (1)
+C1688,37,139.1,28.7,6,178,Electronics,Female,164.58,3,At-Risk / Dormant (2)
+C1689,42,125.3,24.4,6,125,Home,Male,160.02,3,At-Risk / Dormant (2)
+C1690,49,10.6,6.7,2,245,Groceries,Female,14.39,1,At-Risk / Dormant (1)
+C1691,36,41.7,69.1,11,41,Groceries,Female,672.56,4,Moderate / Emerging
+C1692,37,42.2,79.7,19,36,Groceries,Female,1356.21,4,Moderate / Emerging
+C1693,34,13.8,14.1,1,336,Groceries,Male,12.87,1,At-Risk / Dormant (1)
+C1694,48,111.0,71.2,24,9,Electronics,Male,1648.05,2,Premium / High Value
+C1695,39,76.2,32.7,5,145,Electronics,Male,146.12,3,At-Risk / Dormant (2)
+C1696,43,66.4,74.0,10,17,Fashion,Female,597.82,4,Moderate / Emerging
+C1697,47,81.2,31.1,6,123,Electronics,Male,214.92,3,At-Risk / Dormant (2)
+C1698,37,84.1,14.1,6,165,Electronics,Female,100.36,3,At-Risk / Dormant (2)
+C1699,27,39.8,76.5,27,14,Fashion,Male,1934.61,0,Loyal & Active
+C1700,43,26.7,11.6,1,168,Groceries,Male,10.85,1,At-Risk / Dormant (1)
+C1701,32,67.5,50.7,17,42,Fashion,Female,691.96,4,Moderate / Emerging
+C1702,64,67.2,83.9,25,12,Beauty,Female,2248.73,2,Premium / High Value
+C1703,26,76.7,70.6,17,15,Fashion,Male,1356.44,4,Moderate / Emerging
+C1704,48,118.2,90.0,29,12,Beauty,Male,2241.06,2,Premium / High Value
+C1705,33,58.9,75.9,20,32,Home,Male,1311.35,4,Moderate / Emerging
+C1706,28,24.1,95.1,24,8,Fashion,Female,2547.23,0,Loyal & Active
+C1707,24,16.2,63.3,19,15,Fashion,Female,1258.65,0,Loyal & Active
+C1708,39,23.9,12.7,3,143,Groceries,Male,31.16,1,At-Risk / Dormant (1)
+C1709,54,108.5,77.9,22,6,Home,Male,1797.81,2,Premium / High Value
+C1710,35,25.6,23.7,3,300,Groceries,Female,65.67,1,At-Risk / Dormant (1)
+C1711,18,11.3,29.1,5,193,Groceries,Male,137.86,1,At-Risk / Dormant (1)
+C1712,42,129.8,17.9,2,122,Electronics,Female,39.66,3,At-Risk / Dormant (2)
+C1713,28,60.2,74.5,24,29,Fashion,Female,2010.38,0,Loyal & Active
+C1714,45,72.8,29.1,9,197,Home,Female,251.46,3,At-Risk / Dormant (2)
+C1715,28,18.6,92.7,18,10,Beauty,Female,1967.05,0,Loyal & Active
+C1716,26,31.6,62.3,19,19,Beauty,Female,1139.41,4,Moderate / Emerging
+C1717,64,99.5,61.5,18,1,Electronics,Female,1227.37,2,Premium / High Value
+C1718,42,41.5,68.6,19,31,Home,Male,1294.99,4,Moderate / Emerging
+C1719,22,40.2,76.7,20,3,Fashion,Female,1777.93,0,Loyal & Active
+C1720,54,117.4,77.3,25,9,Home,Female,2247.7,2,Premium / High Value
+C1721,18,28.9,84.7,15,7,Electronics,Male,1060.83,0,Loyal & Active
+C1722,40,83.6,64.1,23,46,Fashion,Female,1731.71,4,Moderate / Emerging
+C1723,45,107.9,19.5,3,78,Groceries,Male,66.12,3,At-Risk / Dormant (2)
+C1724,47,121.2,29.3,8,64,Home,Female,261.71,3,At-Risk / Dormant (2)
+C1725,37,139.1,13.1,6,98,Groceries,Male,69.2,3,At-Risk / Dormant (2)
+C1726,24,36.3,98.3,26,6,Electronics,Male,2867.73,0,Loyal & Active
+C1727,18,16.4,79.0,19,3,Fashion,Female,1711.22,0,Loyal & Active
+C1728,28,22.8,63.6,29,13,Fashion,Female,1688.84,0,Loyal & Active
+C1729,49,77.5,24.0,7,80,Electronics,Female,198.39,3,At-Risk / Dormant (2)
+C1730,44,118.6,28.2,9,173,Home,Female,208.1,3,At-Risk / Dormant (2)
+C1731,51,117.1,38.6,9,145,Electronics,Male,298.75,3,At-Risk / Dormant (2)
+C1732,46,109.0,62.4,26,4,Beauty,Male,1646.79,2,Premium / High Value
+C1733,60,11.9,30.1,3,105,Groceries,Male,93.04,1,At-Risk / Dormant (1)
+C1734,62,86.6,80.8,28,10,Beauty,Female,2393.76,2,Premium / High Value
+C1735,61,93.5,71.6,19,10,Beauty,Male,1097.55,2,Premium / High Value
+C1736,66,124.3,93.8,20,5,Beauty,Female,2221.46,2,Premium / High Value
+C1737,24,15.2,75.5,34,10,Fashion,Female,2099.38,0,Loyal & Active
+C1738,43,74.4,79.4,10,39,Home,Male,680.64,4,Moderate / Emerging
+C1739,43,70.3,29.4,2,83,Electronics,Female,47.37,3,At-Risk / Dormant (2)
+C1740,30,25.3,9.2,2,301,Groceries,Male,18.89,1,At-Risk / Dormant (1)
+C1741,36,27.2,18.6,4,313,Groceries,Female,87.26,1,At-Risk / Dormant (1)
+C1742,19,21.9,9.1,3,345,Groceries,Male,29.11,1,At-Risk / Dormant (1)
+C1743,48,72.4,72.7,26,12,Beauty,Female,2134.15,2,Premium / High Value
+C1744,18,33.8,83.2,29,8,Beauty,Male,1943.06,0,Loyal & Active
+C1745,28,71.6,67.5,22,22,Home,Male,1509.96,4,Moderate / Emerging
+C1746,46,91.1,87.8,24,1,Home,Female,2073.12,2,Premium / High Value
+C1747,51,10.8,28.3,5,272,Groceries,Female,141.44,1,At-Risk / Dormant (1)
+C1748,43,14.2,11.5,4,184,Groceries,Male,38.13,1,At-Risk / Dormant (1)
+C1749,54,100.8,87.0,25,13,Electronics,Female,2335.46,2,Premium / High Value
+C1750,44,57.1,53.4,19,21,Home,Female,1015.91,4,Moderate / Emerging
+C1751,60,75.3,92.6,18,9,Electronics,Female,1843.58,2,Premium / High Value
+C1752,36,26.5,10.9,4,245,Groceries,Male,43.34,1,At-Risk / Dormant (1)
+C1753,41,84.4,28.9,8,110,Electronics,Male,198.77,3,At-Risk / Dormant (2)
+C1754,47,73.3,60.1,21,11,Beauty,Female,1336.95,4,Moderate / Emerging
+C1755,29,60.7,65.0,21,22,Groceries,Female,1186.12,4,Moderate / Emerging
+C1756,37,79.3,42.7,9,72,Groceries,Male,441.54,3,At-Risk / Dormant (2)
+C1757,31,13.3,19.6,5,361,Groceries,Female,102.43,1,At-Risk / Dormant (1)
+C1758,42,73.4,12.4,9,190,Electronics,Male,96.3,3,At-Risk / Dormant (2)
+C1759,37,82.1,70.0,24,16,Home,Female,1990.69,4,Moderate / Emerging
+C1760,20,42.9,87.8,20,19,Fashion,Female,1768.9,0,Loyal & Active
+C1761,62,20.4,19.0,3,113,Groceries,Female,47.26,1,At-Risk / Dormant (1)
+C1762,51,84.0,23.9,4,61,Electronics,Male,100.45,3,At-Risk / Dormant (2)
+C1763,69,107.6,60.7,18,13,Electronics,Male,984.74,2,Premium / High Value
+C1764,40,86.5,75.8,20,11,Fashion,Male,1700.16,4,Moderate / Emerging
+C1765,38,11.4,6.6,1,210,Groceries,Male,7.44,1,At-Risk / Dormant (1)
+C1766,56,87.4,28.8,9,196,Electronics,Female,308.86,3,At-Risk / Dormant (2)
+C1767,46,109.1,70.3,24,6,Electronics,Female,1688.46,2,Premium / High Value
+C1768,48,61.9,92.6,24,8,Home,Male,2182.36,2,Premium / High Value
+C1769,37,104.4,34.3,8,177,Home,Female,302.22,3,At-Risk / Dormant (2)
+C1770,46,22.5,22.1,5,182,Groceries,Female,94.26,1,At-Risk / Dormant (1)
+C1771,37,24.2,31.4,3,121,Groceries,Male,95.97,1,At-Risk / Dormant (1)
+C1772,47,102.4,15.9,3,129,Electronics,Female,48.58,3,At-Risk / Dormant (2)
+C1773,27,45.6,69.1,12,28,Home,Female,693.04,4,Moderate / Emerging
+C1774,48,79.8,44.7,9,90,Electronics,Male,389.1,3,At-Risk / Dormant (2)
+C1775,64,60.9,93.0,26,7,Electronics,Female,2759.7,2,Premium / High Value
+C1776,39,24.3,9.4,5,245,Groceries,Female,53.7,1,At-Risk / Dormant (1)
+C1777,43,137.9,28.7,2,172,Groceries,Female,48.2,3,At-Risk / Dormant (2)
+C1778,59,109.2,43.4,4,195,Groceries,Male,145.18,3,At-Risk / Dormant (2)
+C1779,34,17.4,14.2,1,224,Groceries,Male,12.85,1,At-Risk / Dormant (1)
+C1780,32,40.3,67.6,13,42,Fashion,Female,1010.54,4,Moderate / Emerging
+C1781,44,75.0,66.7,18,42,Groceries,Female,1022.38,4,Moderate / Emerging
+C1782,49,120.0,16.3,5,98,Electronics,Female,88.67,3,At-Risk / Dormant (2)
+C1783,58,81.7,36.5,6,120,Groceries,Male,184.06,3,At-Risk / Dormant (2)
+C1784,54,111.0,44.7,9,140,Home,Male,422.12,3,At-Risk / Dormant (2)
+C1785,53,134.5,37.9,7,137,Groceries,Male,250.03,3,At-Risk / Dormant (2)
+C1786,45,67.4,57.5,26,4,Beauty,Female,1667.77,2,Premium / High Value
+C1787,33,19.1,27.5,2,340,Groceries,Female,49.14,1,At-Risk / Dormant (1)
+C1788,40,78.0,75.3,15,24,Home,Female,1192.39,4,Moderate / Emerging
+C1789,51,82.7,21.3,4,108,Groceries,Female,76.19,3,At-Risk / Dormant (2)
+C1790,37,46.8,73.9,20,21,Fashion,Female,1604.32,4,Moderate / Emerging
+C1791,34,55.3,76.7,11,13,Fashion,Male,969.81,4,Moderate / Emerging
+C1792,54,88.9,71.4,18,14,Beauty,Female,1093.35,2,Premium / High Value
+C1793,65,104.3,79.2,23,3,Beauty,Female,2088.72,2,Premium / High Value
+C1794,62,98.4,72.6,28,14,Home,Female,2108.89,2,Premium / High Value
+C1795,40,50.0,61.6,13,42,Groceries,Male,681.36,4,Moderate / Emerging
+C1796,47,64.9,63.4,28,9,Electronics,Female,1723.75,2,Premium / High Value
+C1797,46,28.6,10.3,1,325,Groceries,Male,8.9,1,At-Risk / Dormant (1)
+C1798,28,45.0,70.4,14,32,Fashion,Male,1064.59,4,Moderate / Emerging
+C1799,49,72.2,74.1,24,4,Beauty,Male,1962.55,2,Premium / High Value
+C1800,28,47.4,77.6,18,38,Home,Male,1176.55,4,Moderate / Emerging
+C1801,65,104.6,90.1,19,1,Home,Male,1716.1,2,Premium / High Value
+C1802,42,64.6,46.1,20,49,Groceries,Female,1038.03,4,Moderate / Emerging
+C1803,24,29.8,9.3,2,124,Groceries,Female,21.85,1,At-Risk / Dormant (1)
+C1804,24,25.5,75.1,24,2,Fashion,Male,1812.15,0,Loyal & Active
+C1805,43,97.5,31.7,4,76,Groceries,Male,149.64,3,At-Risk / Dormant (2)
+C1806,59,27.8,30.6,5,159,Groceries,Male,155.18,1,At-Risk / Dormant (1)
+C1807,24,19.0,62.5,25,7,Beauty,Female,1496.37,0,Loyal & Active
+C1808,44,47.6,75.6,12,40,Home,Female,1033.56,4,Moderate / Emerging
+C1809,27,37.1,75.1,15,6,Fashion,Male,1123.34,4,Moderate / Emerging
+C1810,33,51.8,67.2,23,10,Home,Female,1528.23,4,Moderate / Emerging
+C1811,22,35.7,90.3,16,15,Fashion,Female,1439.2,0,Loyal & Active
+C1812,60,11.3,5.6,2,129,Groceries,Male,12.75,1,At-Risk / Dormant (1)
+C1813,59,88.1,56.6,29,8,Beauty,Male,1859.34,2,Premium / High Value
+C1814,48,102.1,77.1,23,5,Electronics,Female,1704.86,2,Premium / High Value
+C1815,67,80.7,79.1,22,8,Electronics,Female,1624.16,2,Premium / High Value
+C1816,55,73.7,70.5,29,9,Home,Female,2037.9,2,Premium / High Value
+C1817,57,23.9,21.9,4,293,Groceries,Male,90.15,1,At-Risk / Dormant (1)
+C1818,29,29.1,92.9,20,18,Beauty,Male,1663.53,0,Loyal & Active
+C1819,39,57.7,65.3,19,26,Home,Male,1386.58,4,Moderate / Emerging
+C1820,57,70.8,31.1,3,69,Groceries,Female,92.8,3,At-Risk / Dormant (2)
+C1821,50,11.8,7.5,2,170,Groceries,Female,14.0,1,At-Risk / Dormant (1)
+C1822,30,65.6,74.3,20,27,Groceries,Male,1252.29,4,Moderate / Emerging
+C1823,42,26.1,34.2,3,262,Groceries,Female,91.88,1,At-Risk / Dormant (1)
+C1824,44,43.4,54.3,15,23,Groceries,Male,960.88,4,Moderate / Emerging
+C1825,28,79.6,71.4,22,48,Fashion,Female,1448.34,4,Moderate / Emerging
+C1826,64,105.5,62.1,29,10,Beauty,Male,1562.36,2,Premium / High Value
+C1827,21,31.2,96.4,22,6,Fashion,Female,2087.44,0,Loyal & Active
+C1828,53,72.8,14.5,4,108,Groceries,Female,53.52,3,At-Risk / Dormant (2)
+C1829,20,21.6,22.1,5,347,Groceries,Male,89.95,1,At-Risk / Dormant (1)
+C1830,36,105.5,20.6,8,149,Home,Male,153.14,3,At-Risk / Dormant (2)
+C1831,26,30.0,15.8,2,211,Groceries,Male,32.16,1,At-Risk / Dormant (1)
+C1832,60,106.5,78.3,27,9,Electronics,Male,2157.83,2,Premium / High Value
+C1833,18,39.3,73.9,34,10,Fashion,Male,2368.44,0,Loyal & Active
+C1834,22,25.4,68.6,25,1,Beauty,Female,1678.85,0,Loyal & Active
+C1835,50,25.0,17.2,1,238,Groceries,Male,20.4,1,At-Risk / Dormant (1)
+C1836,31,68.9,73.3,18,29,Groceries,Male,1254.67,4,Moderate / Emerging
+C1837,46,69.0,63.8,28,2,Beauty,Male,1613.64,2,Premium / High Value
+C1838,27,72.2,55.2,22,23,Home,Male,1089.79,4,Moderate / Emerging
+C1839,61,26.3,9.3,3,258,Groceries,Male,27.43,1,At-Risk / Dormant (1)
+C1840,31,47.5,59.6,16,49,Fashion,Female,1052.59,4,Moderate / Emerging
+C1841,40,15.4,29.3,3,240,Groceries,Male,77.56,1,At-Risk / Dormant (1)
+C1842,29,25.5,27.1,1,116,Groceries,Male,29.37,1,At-Risk / Dormant (1)
+C1843,26,37.4,69.5,18,17,Fashion,Male,1011.38,4,Moderate / Emerging
+C1844,60,16.8,25.2,3,198,Groceries,Female,73.15,1,At-Risk / Dormant (1)
+C1845,49,15.3,15.3,2,338,Groceries,Female,33.98,1,At-Risk / Dormant (1)
+C1846,34,87.5,76.9,17,13,Fashion,Male,1222.97,4,Moderate / Emerging
+C1847,45,101.8,31.0,6,100,Groceries,Male,190.74,3,At-Risk / Dormant (2)
+C1848,41,51.4,77.9,12,31,Fashion,Female,824.49,4,Moderate / Emerging
+C1849,22,41.5,79.3,33,8,Electronics,Female,2870.21,0,Loyal & Active
+C1850,18,30.5,87.2,30,11,Beauty,Female,2147.5,0,Loyal & Active
+C1851,30,21.3,24.3,4,324,Groceries,Male,110.91,1,At-Risk / Dormant (1)
+C1852,52,61.0,80.9,29,4,Electronics,Male,2062.88,2,Premium / High Value
+C1853,29,43.5,85.5,31,14,Beauty,Female,3047.44,0,Loyal & Active
+C1854,25,16.5,78.1,28,1,Electronics,Male,2057.8,0,Loyal & Active
+C1855,29,39.3,70.0,27,19,Beauty,Female,2058.35,0,Loyal & Active
+C1856,63,82.6,80.2,25,13,Home,Female,1860.02,2,Premium / High Value
+C1857,59,118.0,21.4,5,199,Groceries,Female,124.37,3,At-Risk / Dormant (2)
+C1858,27,40.3,73.8,21,32,Home,Male,1318.34,4,Moderate / Emerging
+C1859,27,14.8,8.8,5,292,Groceries,Female,38.34,1,At-Risk / Dormant (1)
+C1860,52,72.6,33.3,4,109,Electronics,Female,132.83,3,At-Risk / Dormant (2)
+C1861,40,108.3,29.9,8,195,Groceries,Male,199.2,3,At-Risk / Dormant (2)
+C1862,55,117.1,40.4,7,179,Groceries,Female,248.41,3,At-Risk / Dormant (2)
+C1863,62,24.5,7.5,1,281,Groceries,Male,8.83,1,At-Risk / Dormant (1)
+C1864,49,135.6,36.4,6,123,Groceries,Female,260.03,3,At-Risk / Dormant (2)
+C1865,37,80.3,65.1,12,36,Fashion,Male,742.53,4,Moderate / Emerging
+C1866,36,68.0,76.4,21,47,Home,Female,1876.05,4,Moderate / Emerging
+C1867,18,28.2,84.1,18,1,Electronics,Female,1540.94,0,Loyal & Active
+C1868,29,44.2,81.8,21,8,Beauty,Female,1559.59,0,Loyal & Active
+C1869,44,69.0,70.2,23,13,Groceries,Female,1745.32,2,Premium / High Value
+C1870,33,74.1,47.1,17,32,Fashion,Female,851.59,4,Moderate / Emerging
+C1871,24,17.4,85.9,15,3,Beauty,Male,1540.6,0,Loyal & Active
+C1872,61,123.8,69.3,28,9,Beauty,Male,1758.04,2,Premium / High Value
+C1873,39,89.7,74.5,19,30,Groceries,Female,1512.92,4,Moderate / Emerging
+C1874,65,92.6,72.7,19,9,Beauty,Female,1133.78,2,Premium / High Value
+C1875,68,77.7,56.8,20,8,Home,Female,960.44,2,Premium / High Value
+C1876,29,24.2,98.7,21,11,Electronics,Male,1661.41,0,Loyal & Active
+C1877,46,21.9,28.8,3,220,Groceries,Male,103.66,1,At-Risk / Dormant (1)
+C1878,25,39.1,79.8,33,13,Electronics,Female,2951.8,0,Loyal & Active
+C1879,21,27.3,75.7,23,14,Electronics,Male,1940.79,0,Loyal & Active
+C1880,24,20.2,64.0,29,11,Beauty,Female,1863.22,0,Loyal & Active
+C1881,34,69.8,59.1,20,15,Fashion,Female,1087.47,4,Moderate / Emerging
+C1882,48,121.5,37.8,8,62,Groceries,Female,260.22,3,At-Risk / Dormant (2)
+C1883,26,25.3,98.7,27,14,Fashion,Male,2435.37,0,Loyal & Active
+C1884,41,21.5,19.8,3,301,Groceries,Female,56.45,1,At-Risk / Dormant (1)
+C1885,22,18.9,84.8,24,12,Electronics,Female,2243.86,0,Loyal & Active
+C1886,30,22.5,13.6,5,314,Groceries,Female,69.08,1,At-Risk / Dormant (1)
+C1887,26,40.7,82.1,25,16,Fashion,Male,1705.61,0,Loyal & Active
+C1888,48,61.1,58.2,19,3,Beauty,Male,892.61,4,Moderate / Emerging
+C1889,36,84.7,44.7,6,63,Home,Male,225.54,3,At-Risk / Dormant (2)
+C1890,31,10.7,18.8,4,320,Groceries,Female,72.51,1,At-Risk / Dormant (1)
+C1891,47,11.5,8.9,5,221,Groceries,Male,52.21,1,At-Risk / Dormant (1)
+C1892,54,25.9,11.3,1,263,Groceries,Female,11.92,1,At-Risk / Dormant (1)
+C1893,52,74.2,32.2,6,191,Groceries,Male,216.53,3,At-Risk / Dormant (2)
+C1894,33,25.2,16.6,5,157,Groceries,Female,81.88,1,At-Risk / Dormant (1)
+C1895,58,77.3,24.0,2,181,Groceries,Male,45.34,3,At-Risk / Dormant (2)
+C1896,30,23.8,9.4,4,227,Groceries,Female,31.71,1,At-Risk / Dormant (1)
+C1897,39,59.4,45.8,20,13,Fashion,Male,1053.74,4,Moderate / Emerging
+C1898,42,85.5,52.4,20,16,Groceries,Male,1166.7,4,Moderate / Emerging
+C1899,49,95.4,84.1,19,11,Beauty,Male,1385.77,2,Premium / High Value
+C1900,58,23.5,9.6,1,342,Groceries,Female,9.65,1,At-Risk / Dormant (1)
+C1901,57,110.0,87.1,19,2,Beauty,Male,1646.54,2,Premium / High Value
+C1902,37,118.3,13.5,6,88,Groceries,Male,85.05,3,At-Risk / Dormant (2)
+C1903,25,41.6,82.2,15,4,Fashion,Male,1453.06,4,Moderate / Emerging
+C1904,21,36.4,65.4,20,7,Fashion,Male,1349.74,0,Loyal & Active
+C1905,39,76.5,58.8,21,43,Home,Female,1254.66,4,Moderate / Emerging
+C1906,64,22.7,9.6,4,307,Groceries,Male,31.49,1,At-Risk / Dormant (1)
+C1907,47,137.6,42.8,9,188,Electronics,Female,317.85,3,At-Risk / Dormant (2)
+C1908,50,21.9,7.1,3,316,Groceries,Female,18.64,1,At-Risk / Dormant (1)
+C1909,33,58.5,67.3,19,12,Home,Female,1039.57,4,Moderate / Emerging
+C1910,36,23.8,6.2,2,175,Groceries,Female,13.61,1,At-Risk / Dormant (1)
+C1911,20,30.0,27.9,1,121,Groceries,Male,30.39,1,At-Risk / Dormant (1)
+C1912,29,24.2,99.1,18,13,Electronics,Female,1524.12,0,Loyal & Active
+C1913,33,41.9,46.5,20,10,Home,Female,1055.02,4,Moderate / Emerging
+C1914,40,74.0,31.8,8,128,Electronics,Female,219.27,3,At-Risk / Dormant (2)
+C1915,21,44.3,86.1,33,7,Fashion,Female,2615.33,0,Loyal & Active
+C1916,60,103.3,64.1,24,12,Home,Male,1383.93,2,Premium / High Value
+C1917,66,83.2,77.2,20,13,Home,Male,1465.14,2,Premium / High Value
+C1918,31,69.7,68.9,21,29,Home,Female,1304.91,4,Moderate / Emerging
+C1919,29,32.7,96.3,22,11,Fashion,Female,2109.24,0,Loyal & Active
+C1920,26,30.0,78.0,22,11,Fashion,Female,1652.44,0,Loyal & Active
+C1921,28,35.3,69.5,18,8,Electronics,Male,1494.48,4,Moderate / Emerging
+C1922,59,12.6,10.3,2,350,Groceries,Male,16.94,1,At-Risk / Dormant (1)
+C1923,34,86.3,75.3,18,14,Fashion,Male,1161.41,4,Moderate / Emerging
+C1924,37,113.2,44.1,4,143,Home,Male,144.85,3,At-Risk / Dormant (2)
+C1925,39,60.0,68.3,18,16,Groceries,Male,1291.28,4,Moderate / Emerging
+C1926,52,86.5,26.3,5,63,Groceries,Female,108.07,3,At-Risk / Dormant (2)
+C1927,22,32.2,76.2,27,6,Fashion,Male,2334.28,0,Loyal & Active
+C1928,47,114.2,13.6,7,62,Home,Male,95.65,3,At-Risk / Dormant (2)
+C1929,50,77.8,87.4,22,12,Electronics,Female,1943.57,2,Premium / High Value
+C1930,42,62.9,48.0,24,21,Groceries,Male,1180.38,4,Moderate / Emerging
+C1931,51,86.6,41.3,3,141,Groceries,Male,107.59,3,At-Risk / Dormant (2)
+C1932,18,10.4,22.0,2,102,Groceries,Male,38.68,1,At-Risk / Dormant (1)
+C1933,51,75.1,33.4,7,74,Groceries,Female,216.86,3,At-Risk / Dormant (2)
+C1934,21,22.3,70.4,33,6,Electronics,Male,2410.08,0,Loyal & Active
+C1935,47,72.1,25.8,6,79,Electronics,Female,136.85,3,At-Risk / Dormant (2)
+C1936,26,55.6,70.9,13,25,Fashion,Female,780.25,4,Moderate / Emerging
+C1937,45,77.8,39.5,2,94,Groceries,Male,93.86,3,At-Risk / Dormant (2)
+C1938,44,77.3,20.8,6,147,Electronics,Male,100.94,3,At-Risk / Dormant (2)
+C1939,29,22.5,90.0,32,4,Beauty,Male,3228.71,0,Loyal & Active
+C1940,49,65.7,57.5,19,2,Electronics,Male,1218.37,4,Moderate / Emerging
+C1941,53,127.9,62.1,29,14,Beauty,Female,1654.82,2,Premium / High Value
+C1942,41,83.4,63.9,20,23,Home,Male,1091.73,4,Moderate / Emerging
+C1943,24,28.8,7.8,3,243,Groceries,Female,20.08,1,At-Risk / Dormant (1)
+C1944,39,78.1,77.1,22,33,Fashion,Female,1830.15,4,Moderate / Emerging
+C1945,60,113.7,60.7,20,7,Beauty,Female,1283.35,2,Premium / High Value
+C1946,28,66.6,77.6,17,37,Home,Female,1468.4,4,Moderate / Emerging
+C1947,56,119.5,69.2,21,6,Beauty,Female,1707.5,2,Premium / High Value
+C1948,37,103.6,26.2,3,118,Home,Male,84.63,3,At-Risk / Dormant (2)
+C1949,36,77.3,68.3,14,26,Fashion,Female,824.57,4,Moderate / Emerging
+C1950,62,106.3,85.2,22,14,Electronics,Female,1682.04,2,Premium / High Value
+C1951,42,70.0,61.4,21,12,Groceries,Male,1465.89,4,Moderate / Emerging
+C1952,40,25.3,34.9,4,244,Groceries,Male,123.37,1,At-Risk / Dormant (1)
+C1953,26,17.8,91.7,32,18,Electronics,Female,2432.64,0,Loyal & Active
+C1954,46,14.6,16.2,2,350,Groceries,Female,35.03,1,At-Risk / Dormant (1)
+C1955,59,25.0,33.1,2,105,Groceries,Male,63.62,1,At-Risk / Dormant (1)
+C1956,29,40.6,64.4,23,10,Home,Female,1730.07,0,Loyal & Active
+C1957,18,10.1,31.6,1,289,Groceries,Male,33.5,1,At-Risk / Dormant (1)
+C1958,28,59.8,76.8,20,32,Groceries,Male,1284.35,4,Moderate / Emerging
+C1959,22,35.1,99.0,33,17,Beauty,Female,3852.26,0,Loyal & Active
+C1960,31,84.5,73.8,11,46,Home,Male,733.4,4,Moderate / Emerging
+C1961,38,46.6,46.8,14,15,Home,Female,612.54,4,Moderate / Emerging
+C1962,59,66.3,57.3,24,4,Beauty,Female,1321.44,2,Premium / High Value
+C1963,59,15.2,17.6,4,296,Groceries,Female,57.76,1,At-Risk / Dormant (1)
+C1964,37,86.9,30.3,4,91,Groceries,Male,121.03,3,At-Risk / Dormant (2)
+C1965,29,30.2,81.9,23,15,Fashion,Female,1599.88,0,Loyal & Active
+C1966,50,117.6,13.3,6,180,Groceries,Male,76.64,3,At-Risk / Dormant (2)
+C1967,41,80.8,50.3,11,30,Fashion,Female,520.26,4,Moderate / Emerging
+C1968,28,44.1,61.5,29,10,Beauty,Female,1978.14,0,Loyal & Active
+C1969,42,72.2,20.9,5,156,Electronics,Male,117.17,3,At-Risk / Dormant (2)
+C1970,45,98.1,78.0,23,14,Home,Female,1545.29,2,Premium / High Value
+C1971,24,44.4,79.2,22,17,Electronics,Female,1649.39,0,Loyal & Active
+C1972,46,130.8,42.4,2,168,Home,Male,80.5,3,At-Risk / Dormant (2)
+C1973,49,20.6,11.6,4,110,Groceries,Male,39.93,1,At-Risk / Dormant (1)
+C1974,45,119.3,42.6,5,167,Home,Male,238.43,3,At-Risk / Dormant (2)
+C1975,39,79.6,54.5,10,40,Home,Female,590.18,4,Moderate / Emerging
+C1976,47,133.6,12.8,9,179,Groceries,Male,100.93,3,At-Risk / Dormant (2)
+C1977,50,26.1,14.8,3,195,Groceries,Male,42.03,1,At-Risk / Dormant (1)
+C1978,58,86.0,37.3,3,149,Electronics,Female,94.26,3,At-Risk / Dormant (2)
+C1979,31,11.5,21.1,1,322,Groceries,Male,22.18,1,At-Risk / Dormant (1)
+C1980,25,33.8,69.2,31,10,Electronics,Female,1820.31,0,Loyal & Active
+C1981,18,26.1,17.1,4,283,Groceries,Female,81.7,1,At-Risk / Dormant (1)
+C1982,48,80.7,72.3,29,8,Home,Male,2332.1,2,Premium / High Value
+C1983,18,43.6,76.0,25,9,Electronics,Female,1816.58,0,Loyal & Active
+C1984,44,100.2,17.0,3,162,Groceries,Male,52.6,3,At-Risk / Dormant (2)
+C1985,26,35.1,69.9,19,11,Beauty,Male,1546.62,0,Loyal & Active
+C1986,31,63.3,55.2,10,14,Groceries,Male,563.95,4,Moderate / Emerging
+C1987,44,104.1,44.6,5,97,Groceries,Male,193.97,3,At-Risk / Dormant (2)
+C1988,20,35.3,62.6,33,5,Electronics,Female,1965.57,0,Loyal & Active
+C1989,34,83.1,46.2,14,17,Groceries,Female,735.58,4,Moderate / Emerging
+C1990,29,19.1,96.6,27,18,Beauty,Male,2758.65,0,Loyal & Active
+C1991,26,56.7,50.3,22,25,Fashion,Male,1173.32,4,Moderate / Emerging
+C1992,25,19.5,98.7,19,5,Electronics,Female,2150.46,0,Loyal & Active
+C1993,56,28.2,7.6,5,296,Groceries,Male,43.99,1,At-Risk / Dormant (1)
+C1994,21,20.4,75.9,17,19,Fashion,Female,1506.96,0,Loyal & Active
+C1995,25,20.7,82.2,20,19,Fashion,Male,1377.57,0,Loyal & Active
+C1996,59,126.0,27.0,8,86,Groceries,Female,219.81,3,At-Risk / Dormant (2)
+C1997,64,88.5,78.1,23,4,Electronics,Female,1969.11,2,Premium / High Value
+C1998,58,116.1,36.8,9,187,Home,Female,365.24,3,At-Risk / Dormant (2)
+C1999,26,32.2,81.1,33,17,Beauty,Male,2790.54,0,Loyal & Active
